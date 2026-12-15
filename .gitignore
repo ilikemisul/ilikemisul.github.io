@@ -1,0 +1,7 @@
+.git
+screenshots/
+deploy/
+tools/
+*.zip
+*.pyc
+__pycache__/
