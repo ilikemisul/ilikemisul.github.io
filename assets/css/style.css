@@ -681,48 +681,39 @@ section{scroll-margin-top:calc(var(--head) + 14px)}
   transform-origin: bottom center;
 }
 .doodle-bunny {
-  left: 4%;
+  left: 3%;
   animation: roam-bunny 18s ease-in-out infinite, toddle 0.95s ease-in-out infinite;
 }
 .doodle-pika {
-  left: 36%;
+  left: 28%;
   width: 82px;
   animation: roam-pika 21s ease-in-out infinite, toddle-alt 1.05s ease-in-out infinite;
 }
 .doodle-leaf {
-  left: 20%;
-  width: 86px;
+  left: 14%;
+  width: 78px;
   animation: roam-leaf 23s ease-in-out infinite, toddle 1.15s ease-in-out infinite;
 }
 .doodle-bento {
-  left: 52%;
+  left: 40%;
   width: 78px;
   animation: roam-bento 20s ease-in-out infinite, toddle-alt 1.0s ease-in-out infinite;
 }
-.doodle-girl {
-  left: 82%;
-  width: 76px;
-  animation: roam-girl 25s ease-in-out infinite, toddle 1.1s ease-in-out infinite;
-}
 @keyframes roam-bunny {
-  0%, 100% { left: 4%; }
-  50% { left: 24%; }
-}
-@keyframes roam-pika {
-  0%, 100% { left: 38%; }
+  0%, 100% { left: 3%; }
   50% { left: 18%; }
 }
+@keyframes roam-pika {
+  0%, 100% { left: 28%; }
+  50% { left: 12%; }
+}
 @keyframes roam-leaf {
-  0%, 100% { left: 16%; }
-  50% { left: 42%; }
+  0%, 100% { left: 14%; }
+  50% { left: 34%; }
 }
 @keyframes roam-bento {
-  0%, 100% { left: 54%; }
-  50% { left: 32%; }
-}
-@keyframes roam-girl {
-  0%, 100% { left: 84%; }
-  50% { left: 62%; }
+  0%, 100% { left: 42%; }
+  50% { left: 24%; }
 }
 @keyframes toddle {
   0%, 100% { transform: translateY(0) rotate(-3deg); }
