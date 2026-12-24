@@ -1,30 +1,30 @@
-/* 아이라이크 포토 갤러리 데이터 — build_gallery.py 생성 */
+/* 아이라이크 포토 갤러리 데이터 — updated 2026-12-24 */
 window.ILIKE_GALLERY = {
  "cats": [
   {
    "id": "sand",
    "label": "모래 미디어",
-   "count": 11
+   "count": 10
   },
   {
    "id": "soil",
    "label": "흙 교실",
-   "count": 13
+   "count": 14
   },
   {
    "id": "perf",
    "label": "퍼포먼스",
-   "count": 10
+   "count": 17
   },
   {
    "id": "cook",
    "label": "요리·독후미술",
-   "count": 14
+   "count": 15
   },
   {
    "id": "draw",
    "label": "그림책 드로잉 · 아이 작품",
-   "count": 15
+   "count": 16
   }
  ],
  "photos": [
@@ -79,42 +79,72 @@ window.ILIKE_GALLERY = {
    "h": 1200
   },
   {
-   "id": "sand_hansel_room",
-   "src": "assets/img/gallery/sand_hansel_room.jpg",
-   "thumb": "assets/img/gallery/thumb/sand_hansel_room.jpg",
-   "cat": "sand",
-   "caption": "동화 속 장면을 모래 교실에 그대로",
-   "alt": "헨젤과 그레텔 이야기로 꾸민 모래 교실 풍경과 아이들 작품",
+   "id": "perf_winter_line",
+   "src": "assets/img/gallery/perf_winter_line.jpg",
+   "thumb": "assets/img/gallery/thumb/perf_winter_line.jpg",
+   "cat": "perf",
+   "caption": "벽면 파란 동그라미 드로잉 퍼포먼스",
+   "alt": "전신 앞치마를 입은 아이들이 벽면 종이에 파란 동그라미를 그리며 노는 모습",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_school_visit",
+   "src": "assets/img/gallery/outreach_school_visit.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_school_visit.jpg",
+   "cat": "perf",
+   "caption": "유치원·어린이집 찾아가는 수업",
+   "alt": "기관 교실 바닥에 보호 천을 깔고 진행하는 아이라이크 출강 수업 현장",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_paint_perf",
+   "src": "assets/img/gallery/outreach_paint_perf.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_paint_perf.jpg",
+   "cat": "perf",
+   "caption": "기관 출강 물감·드로잉 활동",
+   "alt": "기관 출강에서 아이들이 둥글게 모여 물감과 붓으로 작품 활동을 하는 모습",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "perf_hansel_room",
+   "src": "assets/img/gallery/perf_hansel_room.jpg",
+   "thumb": "assets/img/gallery/thumb/perf_hansel_room.jpg",
+   "cat": "perf",
+   "caption": "헨젤과 그레텔 퍼포먼스 교실 전경",
+   "alt": "헨젤과 그레텔 벽화와 분홍 매트가 깔린 퍼포먼스 교실 전경",
    "w": 675,
    "h": 1200
   },
   {
-   "id": "sand_hansel_rail1",
-   "src": "assets/img/gallery/sand_hansel_rail1.jpg",
-   "thumb": "assets/img/gallery/thumb/sand_hansel_rail1.jpg",
-   "cat": "sand",
-   "caption": "모래 위 기찻길을 따라",
-   "alt": "분홍 바닥 위 모래 수조에 기찻길과 작은 집을 만든 모습",
+   "id": "perf_hansel_rail1",
+   "src": "assets/img/gallery/perf_hansel_rail1.jpg",
+   "thumb": "assets/img/gallery/thumb/perf_hansel_rail1.jpg",
+   "cat": "perf",
+   "caption": "기찻길·초콜릿 오감 퍼포먼스",
+   "alt": "분홍 매트 위 레일 수조에서 기찻길과 초콜릿 가루로 즐기는 오감 퍼포먼스",
    "w": 675,
    "h": 1200
   },
   {
-   "id": "sand_hansel_rail2",
-   "src": "assets/img/gallery/sand_hansel_rail2.jpg",
-   "thumb": "assets/img/gallery/thumb/sand_hansel_rail2.jpg",
-   "cat": "sand",
-   "caption": "기찻길과 작은 소품들",
-   "alt": "모래 수조 위 기찻길과 자동차, 소품을 놓은 모래 놀이",
+   "id": "perf_hansel_rail2",
+   "src": "assets/img/gallery/perf_hansel_rail2.jpg",
+   "thumb": "assets/img/gallery/thumb/perf_hansel_rail2.jpg",
+   "cat": "perf",
+   "caption": "기찻길 소품과 오감 놀이",
+   "alt": "퍼포먼스 교실 레일 수조 위에 소품과 그릇을 놓고 즐기는 놀이",
    "w": 675,
    "h": 1200
   },
   {
-   "id": "sand_color_balls",
-   "src": "assets/img/gallery/sand_color_balls.jpg",
-   "thumb": "assets/img/gallery/thumb/sand_color_balls.jpg",
-   "cat": "sand",
-   "caption": "알록달록 컬러볼이 가득한 모래 수조",
-   "alt": "하얀 모래와 알록달록한 컬러볼이 가득 담긴 모래 교실 수조",
+   "id": "perf_color_balls",
+   "src": "assets/img/gallery/perf_color_balls.jpg",
+   "thumb": "assets/img/gallery/thumb/perf_color_balls.jpg",
+   "cat": "perf",
+   "caption": "파스텔 컬러볼·오감 풀",
+   "alt": "퍼포먼스 교실 둥근 풀에 알록달록 파스텔 컬러볼과 놀이 재료를 채운 모습",
    "w": 675,
    "h": 1200
   },
@@ -129,6 +159,36 @@ window.ILIKE_GALLERY = {
    "h": 510
   },
   {
+   "id": "sand_ocean_window",
+   "src": "assets/img/gallery/sand_ocean_window.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_ocean_window.jpg",
+   "cat": "sand",
+   "caption": "타원 창 너머 에메랄드빛 바다",
+   "alt": "타원형 창 너머로 푸른 바다 영상이 펼쳐진 모래 미디어 교실",
+   "w": 900,
+   "h": 900
+  },
+  {
+   "id": "sand_cactus_blocks",
+   "src": "assets/img/gallery/sand_cactus_blocks.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_cactus_blocks.jpg",
+   "cat": "sand",
+   "caption": "색빛 모래 위 선인장·블록 놀이",
+   "alt": "다채로운 빛이 비치는 모래 교실에서 블록과 선인장으로 노는 아이들",
+   "w": 900,
+   "h": 675
+  },
+  {
+   "id": "sand_group_class",
+   "src": "assets/img/gallery/sand_group_class.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_group_class.jpg",
+   "cat": "sand",
+   "caption": "무지개 조명 아래 모래 그룹 수업",
+   "alt": "은은한 조명이 비치는 모래 교실에 둘러앉아 수업하는 선생님과 아이들",
+   "w": 900,
+   "h": 1200
+  },
+  {
    "id": "sand_beach_win",
    "src": "assets/img/gallery/sand_beach_win.jpg",
    "thumb": "assets/img/gallery/thumb/sand_beach_win.jpg",
@@ -137,6 +197,16 @@ window.ILIKE_GALLERY = {
    "alt": "둥근 창으로 들여다본 바다 조명이 비치는 모래 교실",
    "w": 680,
    "h": 858
+  },
+  {
+   "id": "soil_tulip_fabric",
+   "src": "assets/img/gallery/soil_tulip_fabric.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_tulip_fabric.jpg",
+   "cat": "soil",
+   "caption": "천 위에 그린 튤립·꽃 생태 작품",
+   "alt": "갈색 천 위에 튤립과 꽃, 햇살을 생생하게 표현한 흙 교실 생태 작품",
+   "w": 900,
+   "h": 1096
   },
   {
    "id": "soil_tiger_room",
@@ -193,8 +263,8 @@ window.ILIKE_GALLERY = {
    "src": "assets/img/gallery/soil_star_group.jpg",
    "thumb": "assets/img/gallery/thumb/soil_star_group.jpg",
    "cat": "soil",
-   "caption": "흙 위에 별을 그린 아이들",
-   "alt": "흙판 위에 별 모양을 그리고 둘러앉아 조물조물 놀이하는 아이들",
+   "caption": "흙과 나무 도구를 탐색하는 아이들",
+   "alt": "흙판과 나무 도구, 롤러로 무늬를 찍으며 탐색하는 아이들",
    "w": 900,
    "h": 1200
   },
@@ -369,6 +439,16 @@ window.ILIKE_GALLERY = {
    "h": 1125
   },
   {
+   "id": "outreach_tangerine_table",
+   "src": "assets/img/gallery/outreach_tangerine_table.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_tangerine_table.jpg",
+   "cat": "cook",
+   "caption": "감귤과 함께하는 오감 테이블 놀이",
+   "alt": "흰 테이블에 둘러앉아 감귤과 도구로 오감 활동을 즐기는 아이들",
+   "w": 675,
+   "h": 1200
+  },
+  {
    "id": "cook_orange_prep",
    "src": "assets/img/gallery/cook_orange_prep.jpg",
    "thumb": "assets/img/gallery/thumb/cook_orange_prep.jpg",
@@ -453,8 +533,8 @@ window.ILIKE_GALLERY = {
    "src": "assets/img/gallery/cook_carrot_box.jpg",
    "thumb": "assets/img/gallery/thumb/cook_carrot_box.jpg",
    "cat": "cook",
-   "caption": "당근 눈사람 샌드위치 포장",
-   "alt": "당근과 빵으로 눈사람 얼굴 샌드위치를 만들어 투명 용기에 포장한 모습",
+   "caption": "토끼 샌드위치 도시락 포장",
+   "alt": "그림책 『으쌰으쌰 당근』을 읽고 만든 토끼 샌드위치 도시락 포장",
    "w": 457,
    "h": 457
   },
@@ -503,10 +583,20 @@ window.ILIKE_GALLERY = {
    "src": "assets/img/gallery/cook_book_lunchbox.jpg",
    "thumb": "assets/img/gallery/thumb/cook_book_lunchbox.jpg",
    "cat": "cook",
-   "caption": "『요술 안경』 그림책 요리",
-   "alt": "『요술 안경』 그림책 앞에 투명 용기에 포장한 샌드위치와 당근 간식을 놓은 모습",
+   "caption": "『으쌰으쌰 당근』 그림책 요리",
+   "alt": "『으쌰으쌰 당근』 그림책 앞에 포장한 토끼 샌드위치 도시락을 놓은 모습",
    "w": 800,
    "h": 800
+  },
+  {
+   "id": "draw_two_kids",
+   "src": "assets/img/gallery/draw_two_kids.jpg",
+   "thumb": "assets/img/gallery/thumb/draw_two_kids.jpg",
+   "cat": "draw",
+   "caption": "완성한 그림을 든 아이들",
+   "alt": "직접 완성한 그림책 드로잉 작품을 들어 보이는 아이들",
+   "w": 900,
+   "h": 569
   },
   {
    "id": "draw_gallery",
