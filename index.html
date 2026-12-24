@@ -63,6 +63,7 @@
       <a href="franchise.html">가맹 안내</a>
       <a href="certificate.html">민간자격</a>
       <a href="drawing.html">그림책 드로잉</a>
+      <a href="photos.html">포토</a>
       <a href="#contact">예약·문의</a>
     </nav>
 
@@ -229,11 +230,11 @@
     </div>
 
     <div class="strip-wrap">
-      <div class="strip reveal">
-        <figure><img src="assets/img/strip-1.jpg" width="574" height="383" loading="lazy" alt="유리벽에 아이들의 그림이 가득 붙은 꼬물낙서 갤러리"><figcaption>꼬물낙서 갤러리</figcaption></figure>
-        <figure><img src="assets/img/strip-2.jpg" width="680" height="453" loading="lazy" alt="물고기 벽화가 그려진 퍼포먼스 교실 전경"><figcaption>퍼포먼스 교실</figcaption></figure>
-        <figure><img src="assets/img/strip-3.jpg" width="700" height="466" loading="lazy" alt="흰 쟁반 위에 귤껍질과 초록 한지로 꾸민 감귤 나무"><figcaption>감귤 나무 꼴라주</figcaption></figure>
-        <figure><img src="assets/img/strip-4.jpg" width="700" height="466" loading="lazy" alt="아이들이 테이블에서 감귤 샌드위치를 만들고 있다"><figcaption>그림책 요리</figcaption></figure>
+      <div class="strip reveal" data-gallery="index-strip">
+        <figure><button type="button" class="photo-btn strip-btn" data-lightbox data-gallery="index-strip" data-full="assets/img/gallery/draw_gallery.jpg" data-thumb="assets/img/gallery/thumb/draw_gallery.jpg" data-caption="아이들 작품이 벽을 채운 드로잉 갤러리" data-cat-label="그림책 드로잉 · 아이 작품" data-alt="아이들의 드로잉 작품이 벽에 빼곡히 붙어 있는 교실 갤러리"><img src="assets/img/gallery/thumb/draw_gallery.jpg" width="675" height="1200" loading="lazy" decoding="async" alt="아이들의 드로잉 작품이 벽에 빼곡히 붙어 있는 교실 갤러리"><figcaption>작품 갤러리</figcaption></button></figure>
+        <figure><button type="button" class="photo-btn strip-btn" data-lightbox data-gallery="index-strip" data-full="assets/img/gallery/perf_space_wall.jpg" data-thumb="assets/img/gallery/thumb/perf_space_wall.jpg" data-caption="우주 탐사 벽화 앞에서" data-cat-label="퍼포먼스" data-alt="벽에 그린 커다란 우주 탐사 벽화와 거울에 비친 아이들"><img src="assets/img/gallery/thumb/perf_space_wall.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="벽에 그린 커다란 우주 탐사 벽화와 거울에 비친 아이들"><figcaption>퍼포먼스 교실</figcaption></button></figure>
+        <figure><button type="button" class="photo-btn strip-btn" data-lightbox data-gallery="index-strip" data-full="assets/img/gallery/cook_citrus_tree.jpg" data-thumb="assets/img/gallery/thumb/cook_citrus_tree.jpg" data-caption="감귤껍질과 한지로 꾸민 감귤 나무" data-cat-label="요리·독후미술" data-alt="흰 종이 위에 감귤껍질과 초록 한지로 감귤 나무를 꼴라주하는 아이들 손"><img src="assets/img/gallery/thumb/cook_citrus_tree.jpg" width="700" height="466" loading="lazy" decoding="async" alt="흰 종이 위에 감귤껍질과 초록 한지로 감귤 나무를 꼴라주하는 아이들 손"><figcaption>감귤 나무 꼴라주</figcaption></button></figure>
+        <figure><button type="button" class="photo-btn strip-btn" data-lightbox data-gallery="index-strip" data-full="assets/img/gallery/cook_citrus_cut.jpg" data-thumb="assets/img/gallery/thumb/cook_citrus_cut.jpg" data-caption="감귤을 잘라 샌드위치를 만들어요" data-cat-label="요리·독후미술" data-alt="주황과 파란 도마 위에서 감귤을 자르고 샌드위치를 만드는 아이들"><img src="assets/img/gallery/thumb/cook_citrus_cut.jpg" width="700" height="466" loading="lazy" decoding="async" alt="주황과 파란 도마 위에서 감귤을 자르고 샌드위치를 만드는 아이들"><figcaption>그림책 요리</figcaption></button></figure>
       </div>
     </div>
   </section>
@@ -375,11 +376,51 @@
     </div>
   </section>
 
+  <!-- PHOTO GALLERY -->
+  <section class="photo-sec" id="photos">
+    <div class="wrap">
+      <div class="photo-sec-head">
+        <header class="sec-head">
+          <p class="label reveal">05 &nbsp;PHOTO GALLERY</p>
+          <h2 class="reveal">교실의 순간을<br>사진으로 만나요</h2>
+          <p class="sec-sub reveal">모래 미디어·흙·퍼포먼스·요리·그림책 드로잉. 실제 수업 사진 63장 중 대표 12장을 골랐습니다. 사진을 누르면 크게 보실 수 있습니다.</p>
+        </header>
+        <a class="p-more reveal" href="photos.html">포토 전체 보기 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="photo-cat-links reveal" aria-label="교실별 사진 바로가기">
+        <a href="photos.html?cat=sand">모래 미디어 <b>11</b></a>
+        <a href="photos.html?cat=soil">흙 교실 <b>13</b></a>
+        <a href="photos.html?cat=perf">퍼포먼스 <b>10</b></a>
+        <a href="photos.html?cat=cook">요리·독후미술 <b>14</b></a>
+        <a href="photos.html?cat=draw">그림책 드로잉 · 아이 작품 <b>15</b></a>
+      </div>
+      <div class="gallery-tiles reveal" data-gallery="index-gallery">
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/sand_jellyfish.jpg" data-thumb="assets/img/gallery/thumb/sand_jellyfish.jpg" data-caption="조명과 모래가 만든 바닷속 해파리" data-cat-label="모래 미디어" data-alt="보랏빛 조명과 해파리 교구로 꾸민 모래 미디어 교실"><img src="assets/img/gallery/thumb/sand_jellyfish.jpg" width="680" height="510" loading="lazy" decoding="async" alt="보랏빛 조명과 해파리 교구로 꾸민 모래 미디어 교실"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">모래 미디어</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">조명과 모래가 만든 바닷속 해파리</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/sand_ant_media.jpg" data-thumb="assets/img/gallery/thumb/sand_ant_media.jpg" data-caption="빛으로 만나는 개미의 세계" data-cat-label="모래 미디어" data-alt="푸른 빛이 비치는 모래 위로 개미와 식물이 영상으로 나타난 모래 미디어 교실"><img src="assets/img/gallery/thumb/sand_ant_media.jpg" width="1057" height="1200" loading="lazy" decoding="async" alt="푸른 빛이 비치는 모래 위로 개미와 식물이 영상으로 나타난 모래 미디어 교실"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">모래 미디어</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">빛으로 만나는 개미의 세계</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/soil_bamboo.jpg" data-thumb="assets/img/gallery/thumb/soil_bamboo.jpg" data-caption="대나무로 만든 물길" data-cat-label="흙 교실" data-alt="흙 위에 대나무를 엮어 수로를 만들고 냄비와 도구로 놀이하는 장면"><img src="assets/img/gallery/thumb/soil_bamboo.jpg" width="680" height="906" loading="lazy" decoding="async" alt="흙 위에 대나무를 엮어 수로를 만들고 냄비와 도구로 놀이하는 장면"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">흙 교실</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">대나무로 만든 물길</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/soil_star_group.jpg" data-thumb="assets/img/gallery/thumb/soil_star_group.jpg" data-caption="흙 위에 별을 그린 아이들" data-cat-label="흙 교실" data-alt="흙판 위에 별 모양을 그리고 둘러앉아 조물조물 놀이하는 아이들"><img src="assets/img/gallery/thumb/soil_star_group.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="흙판 위에 별 모양을 그리고 둘러앉아 조물조물 놀이하는 아이들"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">흙 교실</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">흙 위에 별을 그린 아이들</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/perf_space_rocket.jpg" data-thumb="assets/img/gallery/thumb/perf_space_rocket.jpg" data-caption="우주 로켓을 벽에 그리는 아이" data-cat-label="퍼포먼스" data-alt="타일 벽에 우주 로켓 그림을 붓으로 칠하는 아이"><img src="assets/img/gallery/thumb/perf_space_rocket.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="타일 벽에 우주 로켓 그림을 붓으로 칠하는 아이"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">퍼포먼스</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">우주 로켓을 벽에 그리는 아이</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/perf_yellow_suit.jpg" data-thumb="assets/img/gallery/thumb/perf_yellow_suit.jpg" data-caption="거울 벽에 물고기를 그리는 노란 우주복 친구들" data-cat-label="퍼포먼스" data-alt="노란 우주복을 입은 세 아이가 타일 거울 벽에 물고기 그림을 칠하고 있다"><img src="assets/img/gallery/thumb/perf_yellow_suit.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="노란 우주복을 입은 세 아이가 타일 거울 벽에 물고기 그림을 칠하고 있다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">퍼포먼스</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">거울 벽에 물고기를 그리는 노란 우주복 친구들</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/cook_citrus_tree.jpg" data-thumb="assets/img/gallery/thumb/cook_citrus_tree.jpg" data-caption="감귤껍질과 한지로 꾸민 감귤 나무" data-cat-label="요리·독후미술" data-alt="흰 종이 위에 감귤껍질과 초록 한지로 감귤 나무를 꼴라주하는 아이들 손"><img src="assets/img/gallery/thumb/cook_citrus_tree.jpg" width="700" height="466" loading="lazy" decoding="async" alt="흰 종이 위에 감귤껍질과 초록 한지로 감귤 나무를 꼴라주하는 아이들 손"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">요리·독후미술</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">감귤껍질과 한지로 꾸민 감귤 나무</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/cook_bear_box.jpg" data-thumb="assets/img/gallery/thumb/cook_bear_box.jpg" data-caption="곰돌이 도시락" data-cat-label="요리·독후미술" data-alt="투명 용기에 곰돌이 얼굴 모양 샌드위치를 담아 포장한 모습"><img src="assets/img/gallery/thumb/cook_bear_box.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="투명 용기에 곰돌이 얼굴 모양 샌드위치를 담아 포장한 모습"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">요리·독후미술</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">곰돌이 도시락</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/art_cat_picasso.jpg" data-thumb="assets/img/gallery/thumb/art_cat_picasso.jpg" data-caption="피카소 고양이를 닮은 입체파 고양이" data-cat-label="그림책 드로잉 · 아이 작품" data-alt="여러 색과 입체적인 형태로 꾸민 알록달록한 고양이 그림"><img src="assets/img/gallery/thumb/art_cat_picasso.jpg" width="900" height="900" loading="lazy" decoding="async" alt="여러 색과 입체적인 형태로 꾸민 알록달록한 고양이 그림"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">그림책 드로잉 · 아이 작품</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">피카소 고양이를 닮은 입체파 고양이</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/art_pikachu.jpg" data-thumb="assets/img/gallery/thumb/art_pikachu.jpg" data-caption="알록달록 피카츄" data-cat-label="그림책 드로잉 · 아이 작품" data-alt="파란 바탕에 노란 피카츄를 자유롭게 그린 아이 작품"><img src="assets/img/gallery/thumb/art_pikachu.jpg" width="901" height="1200" loading="lazy" decoding="async" alt="파란 바탕에 노란 피카츄를 자유롭게 그린 아이 작품"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">그림책 드로잉 · 아이 작품</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">알록달록 피카츄</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/art_bunny_garden.jpg" data-thumb="assets/img/gallery/thumb/art_bunny_garden.jpg" data-caption="토끼 정원" data-cat-label="그림책 드로잉 · 아이 작품" data-alt="노란 배경에 토끼와 꽃정원을 그린 아이 작품"><img src="assets/img/gallery/thumb/art_bunny_garden.jpg" width="901" height="1200" loading="lazy" decoding="async" alt="노란 배경에 토끼와 꽃정원을 그린 아이 작품"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">그림책 드로잉 · 아이 작품</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">토끼 정원</span></button>
+        <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-gallery" data-full="assets/img/gallery/draw_gallery.jpg" data-thumb="assets/img/gallery/thumb/draw_gallery.jpg" data-caption="아이들 작품이 벽을 채운 드로잉 갤러리" data-cat-label="그림책 드로잉 · 아이 작품" data-alt="아이들의 드로잉 작품이 벽에 빼곡히 붙어 있는 교실 갤러리"><img src="assets/img/gallery/thumb/draw_gallery.jpg" width="675" height="1200" loading="lazy" decoding="async" alt="아이들의 드로잉 작품이 벽에 빼곡히 붙어 있는 교실 갤러리"><span class="tile-shade" aria-hidden="true"></span><span class="tile-cat">그림책 드로잉 · 아이 작품</span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">아이들 작품이 벽을 채운 드로잉 갤러리</span></button>
+      </div>
+      <div class="photo-sec-foot reveal">
+        <a class="btn btn-primary" href="photos.html">포토 전체 보기 (63장)
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="wrap">
       <header class="sec-head">
-        <p class="label reveal">05 &nbsp;RESERVATION &amp; CONTACT</p>
+        <p class="label reveal">06 &nbsp;RESERVATION &amp; CONTACT</p>
         <h2 class="reveal">예약과 문의</h2>
         <p class="sec-sub reveal">체험 수업은 네이버 예약으로, 자세한 상담은 톡톡이나 전화로 편하게 문의해 주세요.</p>
       </header>
@@ -478,6 +519,7 @@
         <a href="franchise.html">가맹 안내</a>
         <a href="certificate.html">자격증반</a>
         <a href="drawing.html">그림책 드로잉</a>
+        <a href="photos.html">포토</a>
         <a href="https://blog.naver.com/ilikemisul" target="_blank" rel="noopener">네이버 블로그</a>
         <a href="https://www.instagram.com/ilikemisul" target="_blank" rel="noopener">인스타그램</a>
         <a href="https://m.place.naver.com/place/1026016932/booking" target="_blank" rel="noopener">네이버 예약</a>
@@ -521,6 +563,8 @@
   <a href="tel:16668703">전화</a>
 </div>
 
+<script src="assets/js/gallery-data.js" defer></script>
+<script src="assets/js/gallery.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
