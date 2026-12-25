@@ -731,3 +731,30 @@ body.lb-open{overflow:hidden}
   .outreach-cta{width:100%}
   .outreach-cta .btn{width:100%; text-align:center}
 }
+
+/* =========================================================
+   index 교실 카드 사진 격자 (2026-12-25)
+   01 CLASSROOMS — 4개 교실 카드에 사진 6장씩 · 클릭 시 라이트박스
+   ========================================================= */
+.class-gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+.class-gallery .gallery-tile{border-radius:14px; aspect-ratio:1/1; box-shadow:none}
+.class-gallery .tile-zoom{width:24px; height:24px; top:6px; right:6px}
+.class-gallery .tile-cap{
+  padding:20px 8px 7px; font-size:10.5px; line-height:1.35; letter-spacing:-.02em;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.class-more{
+  display:inline-flex; align-items:center; gap:6px; margin-top:18px;
+  font-size:12.5px; font-weight:600; letter-spacing:-.01em; color:var(--green);
+  padding-bottom:3px; border-bottom:1px solid rgba(27,67,50,.26);
+  transition:color .25s var(--ease), border-color .25s var(--ease);
+}
+.class-more span{transition:transform .35s var(--ease)}
+.class-more:hover{color:var(--green-2); border-bottom-color:rgba(27,67,50,.5)}
+.class-more:hover span{transform:translateX(4px)}
+@media (max-width:640px){
+  .class-gallery{grid-template-columns:repeat(2,1fr); gap:7px}
+  .class-gallery .gallery-tile{border-radius:13px}
+  .class-gallery .tile-cap{font-size:11px; padding:22px 9px 8px}
+  .class-gallery .tile-zoom{width:22px; height:22px; top:6px; right:6px}
+}
