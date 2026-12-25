@@ -95,6 +95,153 @@
     labelInstaFrame();
   }
 
+  /* ---------- hero slider (3.5초 자동 크로스페이드) ---------- */
+  var heroSlider = document.getElementById("heroSlider");
+  if (heroSlider) {
+    var heroSlides = Array.prototype.slice.call(heroSlider.querySelectorAll(".hero-slide"));
+    var heroDots = Array.prototype.slice.call(heroSlider.querySelectorAll(".hero-dot"));
+    var heroChipText = heroSlider.querySelector(".hero-chip-text");
+    var heroLabels = heroSlides.map(function (el) {
+      return (el.getAttribute("aria-label") || "").replace(/^\d+\s*\/\s*\d+\s*·\s*/, "");
+    });
+    var HERO_INTERVAL = 3500;
+    var heroIndex = 0;
+    var heroTimer = null;
+    var heroPaused = false;
+    var heroTouchPaused = false;
+    var heroInView = true;
+    var heroStartX = null;
+    var heroStartY = null;
+    var heroDragging = false;
+
+    var loadHeroSlide = function (i) {
+      var slide = heroSlides[i];
+      if (!slide) return;
+      var img = slide.querySelector("img");
+      if (!img) return;
+      var src = img.getAttribute("data-src");
+      if (src) {
+        img.setAttribute("src", src);
+        img.removeAttribute("data-src");
+      }
+    };
+
+    /* 1번(hero.jpg)만 HTML에 바로 싣고, 2~8번은 첫 화면이 그린 뒤 순차 로드 */
+    var warmHeroSlides = function () {
+      var i = 1;
+      (function next() {
+        if (i >= heroSlides.length) return;
+        loadHeroSlide(i++);
+        window.setTimeout(next, 350);
+      })();
+    };
+    if (document.readyState === "complete") {
+      window.setTimeout(warmHeroSlides, 150);
+    } else {
+      window.addEventListener("load", function () { window.setTimeout(warmHeroSlides, 150); }, { once: true });
+    }
+
+    var renderHero = function (index) {
+      heroIndex = (index + heroSlides.length) % heroSlides.length;
+      heroSlides.forEach(function (slide, i) {
+        var on = i === heroIndex;
+        slide.classList.toggle("is-active", on);
+        slide.setAttribute("aria-hidden", on ? "false" : "true");
+      });
+      heroDots.forEach(function (dot, i) {
+        var on = i === heroIndex;
+        dot.classList.toggle("is-active", on);
+        if (on) dot.setAttribute("aria-current", "true");
+        else dot.removeAttribute("aria-current");
+      });
+      if (heroChipText) heroChipText.textContent = heroLabels[heroIndex] || "";
+      if (heroIndex > 0) loadHeroSlide(heroIndex);
+    };
+
+    var heroIsPaused = function () {
+      return heroPaused || heroTouchPaused || !heroInView || document.hidden;
+    };
+
+    var scheduleHero = function () {
+      window.clearTimeout(heroTimer);
+      if (reduceMotion || heroIsPaused()) return;
+      heroTimer = window.setTimeout(function () {
+        renderHero(heroIndex + 1);
+        scheduleHero();
+      }, HERO_INTERVAL);
+    };
+
+    /* 점 클릭·스와이프·탭 이동 후에는 3.5초 타이머를 처음부터 다시 센다 */
+    var goHero = function (index) {
+      renderHero(index);
+      scheduleHero();
+    };
+
+    heroDots.forEach(function (dot, i) {
+      dot.addEventListener("click", function () { goHero(i); });
+    });
+
+    heroSlider.addEventListener("mouseenter", function () { heroPaused = true; scheduleHero(); });
+    heroSlider.addEventListener("mouseleave", function () { heroPaused = false; scheduleHero(); });
+    heroSlider.addEventListener("focusin", function (e) {
+      var target = e.target;
+      var keyboardFocus = false;
+      try { keyboardFocus = !!(target && target.matches && target.matches(":focus-visible")); } catch (err) { keyboardFocus = false; }
+      if (keyboardFocus) { heroPaused = true; scheduleHero(); }
+    });
+    heroSlider.addEventListener("focusout", function () { heroPaused = false; scheduleHero(); });
+    heroSlider.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { goHero(heroIndex - 1); e.preventDefault(); }
+      else if (e.key === "ArrowRight") { goHero(heroIndex + 1); e.preventDefault(); }
+    });
+
+    heroSlider.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1) return;
+      heroStartX = e.touches[0].clientX;
+      heroStartY = e.touches[0].clientY;
+      heroDragging = true;
+      heroTouchPaused = true;
+      scheduleHero();
+    }, { passive: true });
+    heroSlider.addEventListener("touchend", function (e) {
+      if (heroDragging) {
+        heroDragging = false;
+        var t = e.changedTouches && e.changedTouches[0];
+        if (t && heroStartX !== null) {
+          var dx = t.clientX - heroStartX;
+          var dy = t.clientY - heroStartY;
+          if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+            heroTouchPaused = false;
+            goHero(dx < 0 ? heroIndex + 1 : heroIndex - 1);
+            heroStartX = null; heroStartY = null;
+            return;
+          }
+        }
+      }
+      heroDragging = false;
+      heroTouchPaused = false;
+      heroStartX = null;
+      heroStartY = null;
+      scheduleHero();
+    }, { passive: true });
+    heroSlider.addEventListener("touchcancel", function () {
+      heroDragging = false;
+      heroTouchPaused = false;
+      scheduleHero();
+    }, { passive: true });
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) { heroInView = entry.isIntersecting; });
+        scheduleHero();
+      }, { threshold: 0.05 }).observe(heroSlider);
+    }
+    document.addEventListener("visibilitychange", function () { scheduleHero(); });
+
+    renderHero(0);
+    scheduleHero();
+  }
+
   /* ---------- inquiry form ---------- */
   var form = document.getElementById("inquiry");
   if (!form) return;
