@@ -716,3 +716,18 @@ body.lb-open{overflow:hidden}
   .insta-card{border-radius:20px}
   .insta-actions .btn{flex:1 1 100%}
 }
+
+/* =========================================================
+   index 유치원 출강 · 단체 체험 (2026-12-25)
+   ========================================================= */
+.outreach-sec{padding:96px 0 100px; background:linear-gradient(180deg,#FFFDF9,var(--cream) 92%); border-top:1px solid var(--line)}
+.outreach-grid{display:flex; justify-content:space-between; align-items:flex-end; gap:24px 40px; flex-wrap:wrap; margin-top:32px}
+.outreach-checks{margin-top:0; max-width:760px}
+.outreach-cta{display:flex; flex-direction:column; align-items:flex-start; gap:14px}
+.outreach-cta .p-more{margin-top:0}
+.outreach-sec .gallery-tiles{margin-top:30px}
+@media (max-width:640px){
+  .outreach-sec{padding:74px 0 78px}
+  .outreach-cta{width:100%}
+  .outreach-cta .btn{width:100%; text-align:center}
+}

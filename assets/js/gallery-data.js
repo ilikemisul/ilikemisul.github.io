@@ -1,30 +1,35 @@
-/* 아이라이크 포토 갤러리 데이터 — updated 2026-12-24 */
+/* 아이라이크 포토 갤러리 데이터 — updated 2026-12-25 */
 window.ILIKE_GALLERY = {
  "cats": [
   {
    "id": "sand",
    "label": "모래 미디어",
-   "count": 10
+   "count": 21
   },
   {
    "id": "soil",
    "label": "흙 교실",
-   "count": 14
+   "count": 32
   },
   {
    "id": "perf",
    "label": "퍼포먼스",
-   "count": 17
+   "count": 15
   },
   {
    "id": "cook",
    "label": "요리·독후미술",
-   "count": 15
+   "count": 46
   },
   {
    "id": "draw",
    "label": "그림책 드로잉 · 아이 작품",
    "count": 16
+  },
+  {
+   "id": "outreach",
+   "label": "출강 · 단체 체험",
+   "count": 15
   }
  ],
  "photos": [
@@ -92,7 +97,7 @@ window.ILIKE_GALLERY = {
    "id": "outreach_school_visit",
    "src": "assets/img/gallery/outreach_school_visit.jpg",
    "thumb": "assets/img/gallery/thumb/outreach_school_visit.jpg",
-   "cat": "perf",
+   "cat": "outreach",
    "caption": "유치원·어린이집 찾아가는 수업",
    "alt": "기관 교실 바닥에 보호 천을 깔고 진행하는 아이라이크 출강 수업 현장",
    "w": 900,
@@ -102,7 +107,7 @@ window.ILIKE_GALLERY = {
    "id": "outreach_paint_perf",
    "src": "assets/img/gallery/outreach_paint_perf.jpg",
    "thumb": "assets/img/gallery/thumb/outreach_paint_perf.jpg",
-   "cat": "perf",
+   "cat": "outreach",
    "caption": "기관 출강 물감·드로잉 활동",
    "alt": "기관 출강에서 아이들이 둥글게 모여 물감과 붓으로 작품 활동을 하는 모습",
    "w": 900,
@@ -197,6 +202,116 @@ window.ILIKE_GALLERY = {
    "alt": "둥근 창으로 들여다본 바다 조명이 비치는 모래 교실",
    "w": 680,
    "h": 858
+  },
+  {
+   "id": "sand_window_ocean",
+   "src": "assets/img/gallery/sand_window_ocean.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_window_ocean.jpg",
+   "cat": "sand",
+   "caption": "원형 유리창 너머 파란 바닷속 모래 교실",
+   "alt": "벽의 둥근 원형 유리창 밖으로 파란 파도 영상이 흐르는 모래 교실과 낚시 교구가 보인다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_window_castle",
+   "src": "assets/img/gallery/sand_window_castle.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_window_castle.jpg",
+   "cat": "sand",
+   "caption": "원형 유리창으로 들여다본 모래성과 해파리",
+   "alt": "둥근 원형 창 너머로 하얀 모래성과 푸른 모래 수조, 매달린 해파리가 보인다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_window_cherry",
+   "src": "assets/img/gallery/sand_window_cherry.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_window_cherry.jpg",
+   "cat": "sand",
+   "caption": "원형 유리창에 비친 벚꽃 모래정원",
+   "alt": "둥근 원형 창으로 내려다본 모래 교실, 벚꽃나무 영상과 꽃 모양 교구가 가득하다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "sand_window_rose",
+   "src": "assets/img/gallery/sand_window_rose.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_window_rose.jpg",
+   "cat": "sand",
+   "caption": "원형 유리창에 비친 장미와 초록 들판",
+   "alt": "벽에 난 둥근 원형 유리창으로 분홍 장미 영상과 초록 잔디가 내려다보인다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "sand_window_fish",
+   "src": "assets/img/gallery/sand_window_fish.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_window_fish.jpg",
+   "cat": "sand",
+   "caption": "원형 유리창에 매달린 가방 물고기들",
+   "alt": "둥근 원형 창 안으로 거울에 비친 모래 교실과 알록달록한 물고기 가방 조형물이 보인다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_ice_fishing",
+   "src": "assets/img/gallery/sand_ice_fishing.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_ice_fishing.jpg",
+   "cat": "sand",
+   "caption": "눈사람과 빙어낚시가 있는 겨울 모래 교실",
+   "alt": "하얀 눈과 얼음 조각, 눈사람 상자와 초록 장난감 트럭이 놓인 겨울 모래 교실",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "sand_egypt_pyramid",
+   "src": "assets/img/gallery/sand_egypt_pyramid.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_egypt_pyramid.jpg",
+   "cat": "sand",
+   "caption": "노란 컵으로 쌓은 이집트 피라미드",
+   "alt": "노란 종이컵을 층층이 쌓아 만든 피라미드와 초록 선인장이 있는 모래 교실",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_construction_crane",
+   "src": "assets/img/gallery/sand_construction_crane.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_construction_crane.jpg",
+   "cat": "sand",
+   "caption": "도르레와 크레인으로 짓는 건설현장",
+   "alt": "흰 모래 위에 빨간 기중기와 도르레, 블록 건물을 세운 모래 건설현장",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_blossom_mandala",
+   "src": "assets/img/gallery/sand_blossom_mandala.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_blossom_mandala.jpg",
+   "cat": "sand",
+   "caption": "모래 위에 핀 벚꽃 만다라",
+   "alt": "하얀 천 위에 알록달록한 교구를 원형으로 배열해 벚꽃 만다라를 만든 모습",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "sand_beach_river",
+   "src": "assets/img/gallery/sand_beach_river.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_beach_river.jpg",
+   "cat": "sand",
+   "caption": "푸른 물길과 하얀 모래산",
+   "alt": "하얀 모래를 산처럼 쌓고 파란 모래와 장난감 배, 빨간 기중기로 꾸민 모래 수조",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "sand_garden_flowers",
+   "src": "assets/img/gallery/sand_garden_flowers.jpg",
+   "thumb": "assets/img/gallery/thumb/sand_garden_flowers.jpg",
+   "cat": "sand",
+   "caption": "불 켜진 모래정원에 핀 꽃",
+   "alt": "노란 조명이 켜진 모래정원에 꽃과 버섯, 작은 도구를 꽂아 꾸민 장면",
+   "w": 900,
+   "h": 1200
   },
   {
    "id": "soil_tulip_fabric",
@@ -339,6 +454,186 @@ window.ILIKE_GALLERY = {
    "h": 800
   },
   {
+   "id": "soil_pumpkin_bath",
+   "src": "assets/img/gallery/soil_pumpkin_bath.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_pumpkin_bath.jpg",
+   "cat": "soil",
+   "caption": "호박을 파서 만든 호박 목욕탕",
+   "alt": "호박 윗부분을 뚜껑처럼 오려 내고 속에 담긴 노란 물과 꽃잎, 작은 교구를 아이 손으로 만지고 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_pumpkin_web",
+   "src": "assets/img/gallery/soil_pumpkin_web.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_pumpkin_web.jpg",
+   "cat": "soil",
+   "caption": "호박과 주황 거미줄",
+   "alt": "흙 위에 놓인 호박 옆에 주황색 거미줄 모양 종이와 보석 장식 원반을 놓았다",
+   "w": 1200,
+   "h": 1172
+  },
+  {
+   "id": "soil_pumpkin_light",
+   "src": "assets/img/gallery/soil_pumpkin_light.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_pumpkin_light.jpg",
+   "cat": "soil",
+   "caption": "불이 들어온 호박 조명",
+   "alt": "창가에 모아 둔 호박들, 주황색 손잡이를 단 호박 안쪽에서 주황빛이 새어 나온다",
+   "w": 979,
+   "h": 1200
+  },
+  {
+   "id": "soil_monet_window",
+   "src": "assets/img/gallery/soil_monet_window.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_monet_window.jpg",
+   "cat": "soil",
+   "caption": "유리창에 수련을 그리는 아이들",
+   "alt": "흙 교실 유리창 앞에 나란히 선 아이들이 창에 그린 초록 수련과 꽃을 닦고 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "soil_monet_lily",
+   "src": "assets/img/gallery/soil_monet_lily.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_monet_lily.jpg",
+   "cat": "soil",
+   "caption": "흙 위에 그리는 모네의 연못",
+   "alt": "검은 흙 바닥에 놓인 흰 액자 위에 아이들이 파란 구슬과 나뭇가지로 연못을 표현하고 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "soil_monet_plates",
+   "src": "assets/img/gallery/soil_monet_plates.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_monet_plates.jpg",
+   "cat": "soil",
+   "caption": "접시에 담은 모네의 수련",
+   "alt": "파란 비닐 위에 흰 접시를 늘어놓고 초록 물감으로 수련 잎과 분홍 꽃을 그리는 아이들",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "soil_flytrap_jaws",
+   "src": "assets/img/gallery/soil_flytrap_jaws.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_flytrap_jaws.jpg",
+   "cat": "soil",
+   "caption": "파리지옥 입을 활짝 벌린 아이",
+   "alt": "흙 위에 앉아 노란 이빨을 붙인 종이 파리지옥을 두 손으로 들고 있다",
+   "w": 1200,
+   "h": 1051
+  },
+  {
+   "id": "soil_hwangto_path",
+   "src": "assets/img/gallery/soil_hwangto_path.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_hwangto_path.jpg",
+   "cat": "soil",
+   "caption": "교실에 만든 미니 황토길",
+   "alt": "흙 교실 바닥에 붉은 황토를 길처럼 이어 깔고 식물 화분을 둘러 놓았다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_room_view",
+   "src": "assets/img/gallery/soil_room_view.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_room_view.jpg",
+   "cat": "soil",
+   "caption": "유리벽 너머로 본 흙 교실",
+   "alt": "복도에서 유리벽 너머로 본 흙 교실, 초록 덩굴과 식물, 테라리움 정원이 펼쳐진다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "soil_dino_glass",
+   "src": "assets/img/gallery/soil_dino_glass.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_dino_glass.jpg",
+   "cat": "soil",
+   "caption": "유리창에 기어오른 초록 공룡",
+   "alt": "복도 유리벽에 초록 점토로 붙인 공룡과 노란 구슬, 나뭇가지가 유리창 가득 이어져 있다",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "id": "soil_forest_brunch",
+   "src": "assets/img/gallery/soil_forest_brunch.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_forest_brunch.jpg",
+   "cat": "soil",
+   "caption": "숲속 브런치 피자 놀이대",
+   "alt": "흙 교실에 차린 나무 놀이대에 피자 간판과 초록·주황 재료가 담긴 통이 놓여 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_brunch_plates",
+   "src": "assets/img/gallery/soil_brunch_plates.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_brunch_plates.jpg",
+   "cat": "soil",
+   "caption": "흙 위에 차린 브런치 피자",
+   "alt": "아이들의 손이 초록 완두콩과 노란 피자, 토핑을 접시에 담고 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_strawberry_cake",
+   "src": "assets/img/gallery/soil_strawberry_cake.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_strawberry_cake.jpg",
+   "cat": "soil",
+   "caption": "흙으로 빚은 딸기 케이크",
+   "alt": "흰 접시 위에 분홍·흰색 점토로 만든 딸기 케이크와 초록 잎을 올렸다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_strawberry_room",
+   "src": "assets/img/gallery/soil_strawberry_room.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_strawberry_room.jpg",
+   "cat": "soil",
+   "caption": "딸기 동산이 된 흙 교실",
+   "alt": "흙 교실 벽면에 딸기 그림이 가득하고, 바닥에는 딸기 모양 가방과 붉은 길, 화분이 놓여 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_kimchi_tray",
+   "src": "assets/img/gallery/soil_kimchi_tray.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_kimchi_tray.jpg",
+   "cat": "soil",
+   "caption": "김장 배추 접시",
+   "alt": "스테인리스 쟁반 위에 빨갛게 물들인 한지와 초록 잎, 흰 꽃으로 꾸민 김장 접시가 놓여 있다",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "id": "soil_kimchi_girls",
+   "src": "assets/img/gallery/soil_kimchi_girls.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_kimchi_girls.jpg",
+   "cat": "soil",
+   "caption": "벽에 붙인 커다란 배추에 김장을 해요",
+   "alt": "두 아이가 벽에 붙인 커다란 종이 배추에 붉은 물감을 손으로 찍어 바르고 있다",
+   "w": 1200,
+   "h": 1008
+  },
+  {
+   "id": "soil_jeju_stones",
+   "src": "assets/img/gallery/soil_jeju_stones.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_jeju_stones.jpg",
+   "cat": "soil",
+   "caption": "파란 비닐 위에 쌓은 제주 돌담",
+   "alt": "흙과 파란 비닐로 만든 제주도 위에 자갈 돌담과 조개, 돌하르방을 올렸다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "soil_tangerine_hat",
+   "src": "assets/img/gallery/soil_tangerine_hat.jpg",
+   "thumb": "assets/img/gallery/thumb/soil_tangerine_hat.jpg",
+   "cat": "soil",
+   "caption": "귤 껍질로 꾸민 귤 모자",
+   "alt": "귤 껍질을 오려 붙여 머리와 모자를 만든 종이 인형들이 널려 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
    "id": "perf_space_rocket",
    "src": "assets/img/gallery/perf_space_rocket.jpg",
    "thumb": "assets/img/gallery/thumb/perf_space_rocket.jpg",
@@ -442,7 +737,7 @@ window.ILIKE_GALLERY = {
    "id": "outreach_tangerine_table",
    "src": "assets/img/gallery/outreach_tangerine_table.jpg",
    "thumb": "assets/img/gallery/thumb/outreach_tangerine_table.jpg",
-   "cat": "cook",
+   "cat": "outreach",
    "caption": "감귤과 함께하는 오감 테이블 놀이",
    "alt": "흰 테이블에 둘러앉아 감귤과 도구로 오감 활동을 즐기는 아이들",
    "w": 675,
@@ -587,6 +882,326 @@ window.ILIKE_GALLERY = {
    "alt": "『으쌰으쌰 당근』 그림책 앞에 포장한 토끼 샌드위치 도시락을 놓은 모습",
    "w": 800,
    "h": 800
+  },
+  {
+   "id": "cook_hungry_caterpillar",
+   "src": "assets/img/gallery/cook_hungry_caterpillar.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_hungry_caterpillar.jpg",
+   "cat": "cook",
+   "caption": "『배고픈 애벌레』 코인티슈 애벌레와 과일 한 상자",
+   "alt": "초록과 파랑으로 물든 코인티슈 날개를 펼친 애벌레 조형물 옆에 포도·사과·바나나·키위를 담은 상자가 놓여 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_caterpillar_peas",
+   "src": "assets/img/gallery/cook_caterpillar_peas.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_caterpillar_peas.jpg",
+   "cat": "cook",
+   "caption": "완두콩 꼬투리와 애벌레",
+   "alt": "동그란 카펫 위에 놓인 하얀 펠트 완두콩 꼬투리와 알록달록한 애벌레 교구",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_caterpillar_butterfly",
+   "src": "assets/img/gallery/cook_caterpillar_butterfly.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_caterpillar_butterfly.jpg",
+   "cat": "cook",
+   "caption": "코인티슈로 접어 만든 나비",
+   "alt": "접시 위에서 코인티슈를 접어 무지개 날개의 나비를 완성했다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_caterpillar_hands",
+   "src": "assets/img/gallery/cook_caterpillar_hands.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_caterpillar_hands.jpg",
+   "cat": "cook",
+   "caption": "완두콩 꼬투리를 열어 콩을 하나, 둘, 셋",
+   "alt": "아이의 두 손이 완두콩 꼬투리를 열어 초록 완두콩을 꺼내고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_mirror",
+   "src": "assets/img/gallery/cook_watermelon_mirror.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_mirror.jpg",
+   "cat": "cook",
+   "caption": "거울에 비친 수박수영장",
+   "alt": "거울 벽에 수박수영장 글자와 수박 조형물, 붉은 쌀이 담긴 수조가 비친다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_room",
+   "src": "assets/img/gallery/cook_watermelon_room.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_room.jpg",
+   "cat": "cook",
+   "caption": "수박수영장이 열린 교실",
+   "alt": "천장에 매달린 수박 조형물과 벽면의 수박 풀장 그림, 바닥에 붉은 쌀을 채운 커다란 수조가 놓여 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_rice",
+   "src": "assets/img/gallery/cook_watermelon_rice.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_rice.jpg",
+   "cat": "cook",
+   "caption": "홍국쌀로 물들인 수박빛 쌀",
+   "alt": "검은 냄비 가득 부풀어 오른 붉은빛 홍국쌀",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_cup",
+   "src": "assets/img/gallery/cook_watermelon_cup.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_cup.jpg",
+   "cat": "cook",
+   "caption": "수박 모양 그릇에 담은 홍국쌀",
+   "alt": "수박 껍질 모양 그릇과 빨간 쌀, 빨간 폼폼이와 솜 공을 담아 놓았다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_book",
+   "src": "assets/img/gallery/cook_watermelon_book.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_book.jpg",
+   "cat": "cook",
+   "caption": "『수박수영장』 그림책과 종이 수박 풀장",
+   "alt": "수박수영장 그림책 앞에 종이로 만든 수박 풀장과 솜 구름을 놓았다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_pool",
+   "src": "assets/img/gallery/cook_watermelon_pool.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_pool.jpg",
+   "cat": "cook",
+   "caption": "『수박수영장』 독후미술 — 물속의 사람들",
+   "alt": "주황빛 액자 안에 아이들이 그린 종이 인형과 솜 구름을 담았다",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "id": "cook_watermelon_people",
+   "src": "assets/img/gallery/cook_watermelon_people.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_watermelon_people.jpg",
+   "cat": "cook",
+   "caption": "수박수영장에 뛰어든 종이 인형들",
+   "alt": "수박 조각과 파란 수영복 종이 인형, 솜 구름으로 채운 작품",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_chestnut_squirrel",
+   "src": "assets/img/gallery/cook_chestnut_squirrel.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_chestnut_squirrel.jpg",
+   "cat": "cook",
+   "caption": "알밤 소풍 — 다람쥐와 간식 상자",
+   "alt": "펠트 다람쥐 옆에 알밤·단풍잎 장식과 간식 상자가 놓여 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "cook_chestnut_cut",
+   "src": "assets/img/gallery/cook_chestnut_cut.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_chestnut_cut.jpg",
+   "cat": "cook",
+   "caption": "유부초밥 재료를 자르는 아이의 손",
+   "alt": "분홍 도마 위에서 유부초밥 속 재료를 칼로 자르는 아이의 손",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_chestnut_leaves",
+   "src": "assets/img/gallery/cook_chestnut_leaves.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_chestnut_leaves.jpg",
+   "cat": "cook",
+   "caption": "알밤과 단풍잎 오감놀이",
+   "alt": "알록달록한 단풍잎 더미에 도토리와 알밤을 묻어 놓았다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_chestnut_lunch",
+   "src": "assets/img/gallery/cook_chestnut_lunch.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_chestnut_lunch.jpg",
+   "cat": "cook",
+   "caption": "알밤 소풍 도시락 네 상자",
+   "alt": "투명 용기 네 개에 다람쥐 얼굴 장식을 올린 유부초밥을 가지런히 담았다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "cook_chestnut_sandwich",
+   "src": "assets/img/gallery/cook_chestnut_sandwich.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_chestnut_sandwich.jpg",
+   "cat": "cook",
+   "caption": "알밤 소풍 도시락 상자",
+   "alt": "상자 안에 세 개를 나란히 담은 얼굴 모양 도시락",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "cook_apple_toast",
+   "src": "assets/img/gallery/cook_apple_toast.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_apple_toast.jpg",
+   "cat": "cook",
+   "caption": "오븐에 구워지는 사과 파이",
+   "alt": "오븐 안 베이킹 페이퍼 위에 사과 조각과 치즈를 올린 빵이 노릇하게 구워지고 있다",
+   "w": 1200,
+   "h": 879
+  },
+  {
+   "id": "cook_apple_play",
+   "src": "assets/img/gallery/cook_apple_play.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_apple_play.jpg",
+   "cat": "cook",
+   "caption": "사과밭에서 사과를 따요",
+   "alt": "커다란 천 위에 흩뿌려진 빨간 사과를 아이가 바구니에 담는 뒷모습",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_apple_sandwich",
+   "src": "assets/img/gallery/cook_apple_sandwich.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_apple_sandwich.jpg",
+   "cat": "cook",
+   "caption": "접시 위에 차린 사과 디저트",
+   "alt": "빨간 접시 위에 사과 조각과 크림을 올려 아이스크림처럼 꾸몄다",
+   "w": 899,
+   "h": 1200
+  },
+  {
+   "id": "cook_pig_pizza_box",
+   "src": "assets/img/gallery/cook_pig_pizza_box.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_pig_pizza_box.jpg",
+   "cat": "cook",
+   "caption": "아기돼지삼형제 돼지피자",
+   "alt": "피자 상자 위에 한입 크기 빵과 피자 재료로 돼지 얼굴과 집을 꾸몄다",
+   "w": 1145,
+   "h": 1200
+  },
+  {
+   "id": "cook_pig_pizza_cheese",
+   "src": "assets/img/gallery/cook_pig_pizza_cheese.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_pig_pizza_cheese.jpg",
+   "cat": "cook",
+   "caption": "돼지피자에 치즈를 듬뿍",
+   "alt": "종이 포일 위에 피자 도우를 올리고 토핑과 치즈를 뿌리는 아이의 손",
+   "w": 1140,
+   "h": 1200
+  },
+  {
+   "id": "cook_sunflower_bagel",
+   "src": "assets/img/gallery/cook_sunflower_bagel.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_sunflower_bagel.jpg",
+   "cat": "cook",
+   "caption": "『파닥파닥 해바라기』 베이글 샌드위치",
+   "alt": "그림책 파닥파닥 해바라기 앞에 해바라기 꽃잎 모양으로 썬 베이글 샌드위치를 놓았다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_sunflower_seed",
+   "src": "assets/img/gallery/cook_sunflower_seed.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_sunflower_seed.jpg",
+   "cat": "cook",
+   "caption": "해바라기씨를 가운데 둔 노란 꽃 접시",
+   "alt": "접시 가운데 해바라기씨를 놓고 노란 꽃 모양 간식으로 둘레를 꾸몄다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "cook_duck_lockers",
+   "src": "assets/img/gallery/cook_duck_lockers.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_duck_lockers.jpg",
+   "cat": "cook",
+   "caption": "오리네 찜질방 사물함",
+   "alt": "골판지로 만든 사물함마다 수건과 목욕용품 그림을 붙였다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_duck_burger",
+   "src": "assets/img/gallery/cook_duck_burger.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_duck_burger.jpg",
+   "cat": "cook",
+   "caption": "오리네 찜질방 미니버거",
+   "alt": "오리네 찜질방 간판 앞에 미니버거 세 개를 담은 통이 놓여 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_panda_sandwich",
+   "src": "assets/img/gallery/cook_panda_sandwich.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_panda_sandwich.jpg",
+   "cat": "cook",
+   "caption": "판다빵집 대나무 샌드위치",
+   "alt": "흰 식탁 위에서 판다 얼굴과 대나무 모양 재료로 샌드위치를 꾸미는 아이의 손",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "id": "cook_panda_hands",
+   "src": "assets/img/gallery/cook_panda_hands.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_panda_hands.jpg",
+   "cat": "cook",
+   "caption": "대나무 샌드위치를 완성해요",
+   "alt": "아이의 손이 전복판 위에 판다 얼굴 샌드위치를 완성하고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_tiger_bread",
+   "src": "assets/img/gallery/cook_tiger_bread.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_tiger_bread.jpg",
+   "cat": "cook",
+   "caption": "『팥빙수의 전설』 앙버터빵",
+   "alt": "팥빙수의 전설 그림책 앞에 호랑이 무늬를 그린 앙버터빵 두 개를 담았다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_tiger_spoon",
+   "src": "assets/img/gallery/cook_tiger_spoon.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_tiger_spoon.jpg",
+   "cat": "cook",
+   "caption": "호랑이 빵을 든 아이",
+   "alt": "I LIKE 앞치마를 한 아이가 호랑이 얼굴 빵을 들고 주황색 스푼을 들고 있다",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "id": "cook_bread_frame",
+   "src": "assets/img/gallery/cook_bread_frame.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_bread_frame.jpg",
+   "cat": "cook",
+   "caption": "브레드이발소 윌크 액자",
+   "alt": "노란 액자 속에 밀짚머리와 나비넥타이를 한 빵 캐릭터 윌크 그림",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_bread_hands",
+   "src": "assets/img/gallery/cook_bread_hands.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_bread_hands.jpg",
+   "cat": "cook",
+   "caption": "빵집 사장이 되어 만든 캐릭터 샌드위치",
+   "alt": "접시 위에서 아이들이 노란 빵과 김으로 캐릭터 얼굴 샌드위치를 조립하고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "cook_tiniping_lunch",
+   "src": "assets/img/gallery/cook_tiniping_lunch.jpg",
+   "thumb": "assets/img/gallery/thumb/cook_tiniping_lunch.jpg",
+   "cat": "cook",
+   "caption": "『도시락 소풍』 티니핑 도시락",
+   "alt": "그림책 도시락 소풍 앞에 노란 곰돌이 모양 식판에 티니핑 얼굴 주먹밥과 샌드위치를 담았다",
+   "w": 900,
+   "h": 1200
   },
   {
    "id": "draw_two_kids",
@@ -747,6 +1362,126 @@ window.ILIKE_GALLERY = {
    "alt": "그림책 드로잉 수업에 쓰는 그림책 표지들이 나란히 놓여 있다",
    "w": 800,
    "h": 800
+  },
+  {
+   "id": "outreach_kids_mural",
+   "src": "assets/img/gallery/outreach_kids_mural.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_kids_mural.jpg",
+   "cat": "outreach",
+   "caption": "유치원 출강 — 벽에 그린 그림을 함께 칠해요",
+   "alt": "노란 방수복을 입은 아이들이 벽에 붙인 그림에 손으로 물감을 칠하고 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "outreach_santa_wall",
+   "src": "assets/img/gallery/outreach_santa_wall.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_santa_wall.jpg",
+   "cat": "outreach",
+   "caption": "기관 단체 퍼포먼스 — 벽화 색칠",
+   "alt": "노란 방수복을 입은 아이들이 벽에 붙인 헨젤과 그레텔 그림을 붓으로 칠하고 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "outreach_yellow_wall",
+   "src": "assets/img/gallery/outreach_yellow_wall.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_yellow_wall.jpg",
+   "cat": "outreach",
+   "caption": "노란 방수복 입고 벽화 퍼포먼스",
+   "alt": "산타 모자를 쓴 노란 방수복 아이들이 벽에 그린 그림 앞에 나란히 서 있다",
+   "w": 1200,
+   "h": 676
+  },
+  {
+   "id": "outreach_soil_hands",
+   "src": "assets/img/gallery/outreach_soil_hands.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_soil_hands.jpg",
+   "cat": "outreach",
+   "caption": "흙 교실 단체 체험 — 귤과 흙으로 놀이해요",
+   "alt": "파란 비닐 위 흙 놀이터에서 귤과 천연 재료를 그릇에 담는 아이들의 손",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_santa_paint",
+   "src": "assets/img/gallery/outreach_santa_paint.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_santa_paint.jpg",
+   "cat": "outreach",
+   "caption": "기관 단체 체험 — 벽에 그린 그림 색칠",
+   "alt": "산타 모자를 쓴 아이들이 벽에 붙인 그림에 물감을 칠하고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_yellow_row",
+   "src": "assets/img/gallery/outreach_yellow_row.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_yellow_row.jpg",
+   "cat": "outreach",
+   "caption": "노란 방수복 입고 모둠별 활동",
+   "alt": "노란 방수복을 입은 아이들이 강당 바닥에 둘러앉아 종이 상자로 활동하고 있다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "outreach_hall_groups",
+   "src": "assets/img/gallery/outreach_hall_groups.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_hall_groups.jpg",
+   "cat": "outreach",
+   "caption": "강당에 깐 매트 위 모둠별 체험 준비",
+   "alt": "강당 바닥에 깐 비닐 위에 모둠별로 접시와 활동지를 세팅해 놓았다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "outreach_soil_group",
+   "src": "assets/img/gallery/outreach_soil_group.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_soil_group.jpg",
+   "cat": "outreach",
+   "caption": "흙 교실 단체 체험에 온 아이들",
+   "alt": "노란 조끼를 입은 아이들이 흙 교실에 줄지어 서 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_strawhat_soil",
+   "src": "assets/img/gallery/outreach_strawhat_soil.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_strawhat_soil.jpg",
+   "cat": "outreach",
+   "caption": "밀짚모자 쓰고 흙 속을 살펴요",
+   "alt": "밀짚모자와 앞치마를 입은 아이 둘이 흙 위에 앉아 흙을 만지고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_barefoot_plate",
+   "src": "assets/img/gallery/outreach_barefoot_plate.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_barefoot_plate.jpg",
+   "cat": "outreach",
+   "caption": "맨발로 흙 위에 꽃 접시를 만들어요",
+   "alt": "맨발의 아이들이 흙 위에 놓인 접시에 꽃 모양 교구와 나뭇가지를 꽂아 꾸미고 있다",
+   "w": 900,
+   "h": 1200
+  },
+  {
+   "id": "outreach_paint_cups",
+   "src": "assets/img/gallery/outreach_paint_cups.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_paint_cups.jpg",
+   "cat": "outreach",
+   "caption": "퍼포먼스 출강에 준비한 알록달록 물감",
+   "alt": "빨강·초록·파랑·노랑 물감을 작은 용기에 담아 나란히 놓았다",
+   "w": 675,
+   "h": 1200
+  },
+  {
+   "id": "outreach_clay_hands",
+   "src": "assets/img/gallery/outreach_clay_hands.jpg",
+   "thumb": "assets/img/gallery/thumb/outreach_clay_hands.jpg",
+   "cat": "outreach",
+   "caption": "흙 위에서 만지는 클레이와 나뭇잎",
+   "alt": "아이의 손이 흙 위 접시에 담긴 클레이와 구슬, 나뭇잎을 만지고 있다",
+   "w": 900,
+   "h": 1200
   }
  ]
 };
