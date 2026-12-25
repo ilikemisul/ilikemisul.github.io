@@ -82,6 +82,19 @@
     spyTargets.forEach(function (t) { spyObs.observe(t); });
   }
 
+  /* ---------- instagram embed: iframe 접근성 제목 보강 ---------- */
+  var instaCard = document.querySelector(".insta-card");
+  if (instaCard && "MutationObserver" in window) {
+    var labelInstaFrame = function () {
+      var frame = instaCard.querySelector("iframe.instagram-media");
+      if (frame && !frame.getAttribute("title")) {
+        frame.setAttribute("title", "인스타그램 @ilikemisul 최신 게시물");
+      }
+    };
+    new MutationObserver(labelInstaFrame).observe(instaCard, { childList: true, subtree: true });
+    labelInstaFrame();
+  }
+
   /* ---------- inquiry form ---------- */
   var form = document.getElementById("inquiry");
   if (!form) return;

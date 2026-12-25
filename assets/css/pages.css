@@ -654,3 +654,65 @@ body.lb-open{overflow:hidden}
   .fran-visit-card{padding:26px 18px}
   .fran-visit-card .fran-cta .btn{flex:1 1 100%}
 }
+
+/* =========================================================
+   INSTAGRAM 실시간 미리보기 (2026-12-25)
+   index.html · franchise.html — @ilikemisul 공식 임베드
+   ========================================================= */
+.insta-sec{
+  padding:96px 0 100px;
+  background:linear-gradient(180deg,#FCF9F2,var(--cream) 88%);
+}
+.insta-inner{display:grid; grid-template-columns:minmax(0,1fr) 540px; gap:60px; align-items:center}
+.insta-copy .sec-sub strong{font-weight:600; color:var(--green)}
+.insta-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:30px}
+.insta-note{
+  margin-top:22px; padding-left:16px; border-left:2px solid rgba(176,138,62,.4);
+  font-size:12.5px; line-height:1.85; color:var(--muted); max-width:46ch;
+  letter-spacing:-.01em; word-break:keep-all; text-wrap:pretty;
+}
+.insta-note strong{font-weight:600; color:var(--green)}
+
+.insta-card{
+  position:relative; width:100%; max-width:540px; justify-self:end;
+  border-radius:24px; overflow:hidden;
+  background:#FFFDF9; border:1px solid rgba(27,67,50,.1);
+  box-shadow:0 30px 60px -44px rgba(24,33,27,.55);
+}
+.insta-card .instagram-media{
+  display:block !important;
+  width:100% !important; max-width:none !important; min-width:0 !important;
+  margin:0 !important; padding:0 !important;
+  border:0 !important; border-radius:0 !important;
+  box-shadow:none !important;
+  background:#FFFDF9 !important;
+}
+.insta-card .instagram-media a{display:block; padding:26px 22px; font-size:13.5px; color:var(--green); text-align:center}
+/* 인스타 임베드 하단의 흰 글씨 버튼 띠를 우리 색 링크 바가 그대로 덮습니다 */
+.insta-band{
+  position:relative; z-index:2;
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  height:64px; margin-top:-64px;
+  background:#FFFDF9; border-top:1px solid rgba(27,67,50,.08);
+  color:var(--green); font-size:13px; font-weight:600; letter-spacing:-.01em;
+  transition:background .25s var(--ease), color .25s var(--ease);
+}
+.insta-band svg{width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .3s var(--ease)}
+.insta-band:hover{background:#F4EEE1}
+.insta-band:hover svg{transform:translateX(3px)}
+
+@media (max-width:1024px){
+  .insta-inner{grid-template-columns:1fr; gap:38px}
+  .insta-card{justify-self:center}
+}
+@media (max-width:860px){
+  .insta-sec{padding:76px 0 80px}
+  .insta-actions{margin-top:24px}
+}
+@media (max-width:537px){
+  .insta-band{height:48px; margin-top:-48px; font-size:12.5px}
+}
+@media (max-width:640px){
+  .insta-card{border-radius:20px}
+  .insta-actions .btn{flex:1 1 100%}
+}
