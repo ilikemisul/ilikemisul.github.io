@@ -758,3 +758,103 @@ body.lb-open{overflow:hidden}
   .class-gallery .tile-cap{font-size:11px; padding:22px 9px 8px}
   .class-gallery .tile-zoom{width:22px; height:22px; top:6px; right:6px}
 }
+
+/* =========================================================
+   가맹 히어로 — 네 가지 테마 동그라미 (2026-12-26)
+   franchise.html .p-hero-copy 안, .p-facts 위
+   흙가드닝 · 모래 미디어아트 · 그림책 쿠킹 · 퍼포먼스
+   ========================================================= */
+.fran-themes{
+  list-style:none; margin:26px 0 0; padding:0;
+  display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:14px; max-width:452px;
+}
+.fran-theme{
+  min-width:0;
+  animation:franDing .52s cubic-bezier(.22,.9,.32,1) both;
+}
+.fran-theme:nth-child(1){animation-delay:.10s}
+.fran-theme:nth-child(2){animation-delay:.24s}
+.fran-theme:nth-child(3){animation-delay:.38s}
+.fran-theme:nth-child(4){animation-delay:.52s}
+
+@keyframes franDing{
+  0%{opacity:0; transform:scale(.55) translateY(10px)}
+  55%{opacity:1; transform:scale(1.09) translateY(-3px)}
+  78%{opacity:1; transform:scale(.97) translateY(0)}
+  100%{opacity:1; transform:scale(1) translateY(0)}
+}
+
+.fran-theme a{
+  display:flex; flex-direction:column; align-items:center; gap:9px;
+  color:var(--green); text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.fran-theme-pic{
+  position:relative; display:block; box-sizing:border-box;
+  width:100%; aspect-ratio:1/1; padding:3px; border-radius:50%;
+  background:linear-gradient(145deg, var(--ring-a, #E7D3B4), var(--ring-b, #C9A45A));
+  box-shadow:0 14px 26px -16px rgba(24,33,27,.55), 0 0 0 1px rgba(27,67,50,.05);
+  transition:transform .42s cubic-bezier(.34,1.56,.64,1), box-shadow .42s var(--ease);
+}
+.fran-theme-pic::after{
+  content:""; position:absolute; inset:3px; border-radius:50%;
+  box-shadow:inset 0 0 0 1px rgba(27,67,50,.06); pointer-events:none;
+}
+.fran-theme-pic img{
+  display:block; width:100%; height:auto; aspect-ratio:1/1; border-radius:50%;
+  object-fit:cover; object-position:50% 50%;
+  border:3px solid #FFFDF7; background:#EDE7D9; box-sizing:border-box;
+}
+.fran-theme-name{
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  width:100%; min-height:2.5em;
+  font-size:12.5px; font-weight:700; line-height:1.25; letter-spacing:-.04em;
+  color:var(--green); text-align:center; word-break:keep-all;
+  transition:color .25s var(--ease);
+}
+
+/* 테마별 어스·파스텔 링 */
+.fran-theme--soil{--ring-a:#E8C1A4; --ring-b:#C88B65}
+.fran-theme--sand{--ring-a:#A3DAD6; --ring-b:#5FA6BB}
+.fran-theme--cook{--ring-a:#F4D595; --ring-b:#D9A453}
+.fran-theme--perf{--ring-a:#C2DAB5; --ring-b:#7DA678}
+
+.fran-theme a:hover .fran-theme-pic,
+.fran-theme a:focus-visible .fran-theme-pic{
+  transform:translateY(-3px) scale(1.07);
+  box-shadow:0 18px 30px -16px rgba(24,33,27,.62), 0 0 0 1px rgba(27,67,50,.06);
+}
+.fran-theme a:active .fran-theme-pic{transform:scale(.96)}
+.fran-theme a:hover .fran-theme-name,
+.fran-theme a:focus-visible .fran-theme-name{color:var(--green-2)}
+
+/* 동그라미에서 이어지는 교실 카드 위치 보정 (고정 헤더에 제목이 가리지 않게) */
+.fran-room{scroll-margin-top:calc(var(--head) + 22px)}
+
+/* 가맹 페이지 히어로 — 첫 화면에 제목 + 동그라미 4개가 먼저 오도록 간격 조정 */
+.page-franchise .p-hero{padding-top:calc(var(--head) + 46px)}
+.page-franchise .p-facts{margin-top:32px}
+
+@media (max-width:940px){
+  .page-franchise .p-hero{padding-top:calc(var(--head) + 26px); padding-bottom:52px}
+  .fran-themes{max-width:452px}
+}
+@media (max-width:640px){
+  .page-franchise .p-hero .label{margin-top:14px}
+  .page-franchise .p-hero h1{margin-top:14px}
+  .page-franchise .p-hero .lead{margin-top:16px}
+  .fran-themes{margin-top:20px; gap:10px; max-width:none}
+  .fran-theme a{gap:7px}
+  .fran-theme-name{font-size:11.5px; letter-spacing:-.045em}
+  .page-franchise .p-facts{margin-top:26px; padding-top:20px}
+}
+@media (max-width:380px){
+  .fran-themes{gap:8px}
+  .fran-theme-name{font-size:11px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .fran-theme{animation:none !important; opacity:1 !important; transform:none !important}
+  .fran-theme-pic,.fran-theme-name{transition:none !important}
+}
