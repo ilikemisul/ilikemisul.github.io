@@ -858,3 +858,166 @@ body.lb-open{overflow:hidden}
   .fran-theme{animation:none !important; opacity:1 !important; transform:none !important}
   .fran-theme-pic,.fran-theme-name{transition:none !important}
 }
+
+/* =========================================================
+   LUXURY ATELIER SUBPAGES — 2026-12-27
+   ceramic cream · champagne gold · deep forest green
+   ========================================================= */
+
+/* quick-nav 이 흐름에 자리하므로 상단 여백 재설정 */
+.p-hero{padding:44px 0 66px}
+.page-franchise .p-hero{padding-top:36px}
+.p-hero-inner{gap:48px; align-items:center}
+.p-hero .label{margin-top:16px}
+.p-hero h1{margin-top:16px; color:var(--green-deep)}
+.p-hero h1 em{color:var(--green); font-size:1em; letter-spacing:-.055em}
+.p-hero h1 em::after{
+  height:.26em; bottom:3px;
+  background:linear-gradient(90deg, rgba(223,197,138,.55), rgba(223,197,138,.06));
+  border-radius:999px;
+}
+.p-hero .lead{margin-top:18px}
+.p-crumb{color:var(--gold-deep); letter-spacing:.18em}
+
+/* 서브페이지 대표 사진 — 골드 아치 이중 프레임 */
+.p-hero-media{
+  border-radius:250px 250px 28px 28px;
+  outline:1px solid var(--gold-line); outline-offset:9px;
+  box-shadow:inset 0 0 0 1px rgba(223,197,138,.45), 0 36px 66px -42px rgba(18,36,27,.55), 0 12px 28px -20px rgba(176,138,62,.35);
+  background:#EDE7D9;
+}
+.p-hero-media::after{box-shadow:inset 0 0 0 1px rgba(176,138,62,.28)}
+.p-hero-media figcaption{
+  background:rgba(255,253,248,.92); color:var(--green);
+  border:1px solid var(--gold-line-2);
+  box-shadow:0 8px 18px -14px rgba(18,36,27,.4);
+}
+
+/* 가맹 히어로 — 첫 화면 구성 (head → peek 레오 아치 → more) */
+.p-hero--franchise{overflow:hidden}
+.p-hero--franchise .p-hero-inner{
+  display:grid;
+  grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  grid-template-areas:"head visual" "more visual";
+  column-gap:44px; row-gap:0; align-items:center;
+}
+.p-hero-head{grid-area:head; align-self:end; min-width:0}
+.p-hero-visual{grid-area:visual; align-self:center; width:100%; max-width:466px; justify-self:end; min-width:0}
+.p-hero-more{grid-area:more; align-self:start; min-width:0}
+
+.hero-pills{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+.pill{
+  display:inline-flex; align-items:center; padding:8px 17px 9px; border-radius:999px;
+  font-size:13px; font-weight:700; letter-spacing:-.02em; line-height:1.3;
+  color:var(--green); white-space:nowrap;
+  background:linear-gradient(180deg,#FFFDF8 0%, #F7EFDF 100%);
+  border:1px solid var(--gold-line);
+  box-shadow:inset 0 1px 0 #fff, 0 8px 14px -12px rgba(120,92,40,.55);
+}
+.pill--solid{
+  background:linear-gradient(180deg,#26543F 0%, #1B4332 100%);
+  color:#FFFDF7; border-color:transparent;
+  box-shadow:inset 0 0 0 1px rgba(223,197,138,.55), 0 12px 18px -14px rgba(18,36,27,.7);
+}
+
+.p-hero--franchise .p-hero-more .fran-themes{margin-top:24px}
+.p-hero--franchise .p-hero-more .lead{margin-top:20px}
+.p-hero--franchise .p-facts{margin-top:22px; padding-top:22px; border-top:1px solid var(--gold-line)}
+.p-hero--franchise .fran-themes{max-width:452px}
+
+/* 프랜차이즈 테마 원형 배지 — 골드 링 다듬기 */
+.fran-theme-pic{
+  box-shadow:0 14px 24px -16px rgba(18,36,27,.55), 0 0 0 1px rgba(176,138,62,.22), inset 0 1px 0 rgba(255,255,255,.6);
+}
+.fran-theme-pic img{border-color:#FFFDF8; box-shadow:inset 0 0 0 1px rgba(176,138,62,.25)}
+.fran-theme-name{color:var(--green-deep)}
+
+/* 서브페이지 섹션 */
+.p-sec--paper{background:linear-gradient(180deg,#FCF9F3 0%, var(--cream) 100%); border-top:1px solid var(--gold-line-2); border-bottom:1px solid var(--gold-line-2)}
+.p-sec--cream2{background:linear-gradient(180deg,#F3ECE0 0%, #F8F3E8 100%); border-top:1px solid var(--gold-line-2)}
+.p-sec--dark .steps > li, .p-sec--dark .cond{background:rgba(250,247,240,.07); border-color:rgba(223,197,138,.26)}
+.fran-room{border-radius:28px; border-color:var(--gold-line)}
+.fran-room-head .n{color:var(--gold-deep)}
+.room-media{border-radius:30px; box-shadow:inset 0 0 0 1px rgba(223,197,138,.4), 0 28px 52px -40px rgba(18,36,27,.6)}
+.room-num{color:var(--gold-deep)}
+.room-body h3{color:var(--green-deep)}
+.room{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 24px)}
+.fran-room{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 20px)}
+.room-facts{border-top-color:var(--gold-line-2)}
+.boundary{background:linear-gradient(180deg,#FBF5E8 0%, #F5ECDA 100%); border-color:var(--gold-line); box-shadow:inset 0 1px 0 #fff, 0 24px 44px -38px rgba(120,92,40,.45)}
+.faq{border-top-color:var(--gold-line)}
+.faq details{border-bottom-color:var(--line)}
+.p-more{border-bottom-color:rgba(176,138,62,.55)}
+.p-more:hover{color:var(--green-2); border-bottom-color:var(--gold)}
+.p-cta{border-top:1px solid rgba(223,197,138,.3)}
+.p-cta h2 em, .fran-visit-copy h2 em{font-style:normal; color:#EFDDB4}
+.fran-visit-card{border:1px solid rgba(223,197,138,.4)}
+.cross a:hover{border-color:rgba(176,138,62,.68)}
+.steps .n, .sup-n, .bene-n, .fran-visit-info b{color:#E4CD9B}
+.steps > li .n, .sup-n, .book span, .price-tag{color:var(--gold-deep)}
+.book span, .price-tag{color:var(--gold-deep)}
+
+/* 포토 페이지 — 필터 바 sticky 위치(헤더 + 모바일 quick-nav) */
+.pg-filter-wrap{top:70px; background:rgba(250,247,240,.93); border-block-color:var(--gold-line-2)}
+.pg-filter{border-color:var(--gold-line-2); background:linear-gradient(180deg,#FFFDF8,#FBF6EC); color:#3F5044}
+.pg-filter:hover{border-color:var(--gold-line); color:var(--green)}
+.pg-filter.is-active{
+  background:linear-gradient(180deg,#26543F,#1B4332); border-color:transparent; color:#FFFDF7;
+  box-shadow:inset 0 0 0 1px rgba(223,197,138,.5);
+}
+.pg-item{border-color:var(--gold-line-2); box-shadow:0 16px 30px -28px rgba(18,36,27,.5)}
+.pg-item:hover{border-color:var(--gold-line)}
+.pg-cat{color:var(--gold-deep)}
+.photo-hero-collage .gallery-tile{outline:1px solid var(--gold-line); outline-offset:5px}
+
+/* 문서 페이지 (privacy) */
+.doc{padding:46px 0 90px}
+.doc h1{color:var(--green-deep)}
+.doc h2{color:var(--green)}
+
+/* 서브페이지 반응형 */
+@media (max-width:1080px){
+  .p-hero--franchise .p-hero-inner{column-gap:34px}
+  .p-hero-visual{max-width:420px}
+}
+@media (max-width:940px){
+  .p-hero{padding:30px 0 56px}
+  .page-franchise .p-hero{padding-top:22px; padding-bottom:46px}
+  .p-hero--franchise .p-hero-inner{
+    grid-template-columns:1fr;
+    grid-template-areas:"head" "visual" "more";
+    row-gap:0;
+  }
+  .p-hero-head{grid-area:head; align-self:auto}
+  .p-hero-visual{grid-area:visual; max-width:430px; justify-self:center; margin-top:18px}
+  .p-hero-more{grid-area:more; align-self:auto}
+  .p-hero--franchise .p-hero-more{padding-top:26px}
+  .p-hero-media{outline-offset:6px}
+}
+@media (max-width:640px){
+  .page-franchise .p-hero{padding:8px 0 42px}
+  .page-franchise .p-crumb{display:none}
+  .page-franchise .p-hero-head .label{margin-top:2px; font-size:10px; letter-spacing:.2em}
+  .page-franchise .p-hero h1{margin-top:6px; font-size:1.92rem; line-height:1.14; letter-spacing:-.05em}
+  .page-franchise .p-hero h1 .h1-pre{font-size:.6em; margin-bottom:3px; letter-spacing:-.035em}
+  .page-franchise .hero-pills{margin-top:10px; gap:6px}
+  .page-franchise .pill{padding:6px 13px 7px; font-size:11.5px}
+  .page-franchise .p-hero-visual{
+    width:calc(100% + 18px); max-width:none; margin:2px -9px 0; justify-self:center;
+  }
+  .page-franchise .p-hero-more{padding-top:24px}
+  .page-franchise .p-hero--franchise .fran-themes{gap:10px}
+  .p-hero-media{border-radius:180px 180px 22px 22px; outline-offset:5px}
+  .p-hero .lead{margin-top:14px; font-size:14.5px}
+}
+@media (max-width:860px){
+  .pg-filter-wrap{top:calc(var(--stuck) + 70px)}
+}
+@media (max-width:380px){
+  .page-franchise .p-hero h1{font-size:1.78rem}
+  .page-franchise .pill{padding:5px 11px 6px; font-size:11px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .fran-theme{animation:none !important}
+}

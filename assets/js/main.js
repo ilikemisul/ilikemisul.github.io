@@ -18,7 +18,7 @@
   var head = document.getElementById("siteHead");
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
   var onScroll = function () {
-    if (head) head.classList.toggle("is-stuck", window.scrollY > 24);
+    if (head) head.classList.toggle("is-stuck", window.scrollY > 6);
     // 페이지 맨 위에서는 현재 섹션 강조를 해제
     if (window.scrollY < window.innerHeight * 0.55) {
       navLinks.forEach(function (a) { a.classList.remove("is-current"); });
@@ -100,6 +100,7 @@
   if (heroSlider) {
     var heroSlides = Array.prototype.slice.call(heroSlider.querySelectorAll(".hero-slide"));
     var heroDots = Array.prototype.slice.call(heroSlider.querySelectorAll(".hero-dot"));
+    var heroJumps = Array.prototype.slice.call(document.querySelectorAll("[data-hero-jump]"));
     var heroChipText = heroSlider.querySelector(".hero-chip-text");
     var heroLabels = heroSlides.map(function (el) {
       return (el.getAttribute("aria-label") || "").replace(/^\d+\s*\/\s*\d+\s*·\s*/, "");
@@ -154,6 +155,11 @@
         if (on) dot.setAttribute("aria-current", "true");
         else dot.removeAttribute("aria-current");
       });
+      heroJumps.forEach(function (btn) {
+        var on = Number(btn.getAttribute("data-hero-jump")) === heroIndex;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
       if (heroChipText) heroChipText.textContent = heroLabels[heroIndex] || "";
       if (heroIndex > 0) loadHeroSlide(heroIndex);
     };
@@ -179,6 +185,9 @@
 
     heroDots.forEach(function (dot, i) {
       dot.addEventListener("click", function () { goHero(i); });
+    });
+    heroJumps.forEach(function (btn) {
+      btn.addEventListener("click", function () { goHero(Number(btn.getAttribute("data-hero-jump")) || 0); });
     });
 
     heroSlider.addEventListener("mouseenter", function () { heroPaused = true; scheduleHero(); });

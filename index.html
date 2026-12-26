@@ -76,9 +76,20 @@
   </div>
 </header>
 
+<nav class="quick-nav" id="quickNav" aria-label="빠른 바로가기">
+  <div class="wrap quick-nav-inner">
+    <a class="qnav-item qnav-item--home is-current" href="index.html" aria-current="page"><span class="qnav-pic"><img src="assets/img/atelier/nav-home.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">홈</span></a>
+    <a class="qnav-item qnav-item--classrooms" href="classrooms.html"><span class="qnav-pic"><img src="assets/img/atelier/nav-classrooms.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">4대교실</span></a>
+    <a class="qnav-item qnav-item--franchise" href="franchise.html"><span class="qnav-pic"><img src="assets/img/atelier/nav-franchise.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">가맹안내</span></a>
+    <a class="qnav-item qnav-item--certificate" href="certificate.html"><span class="qnav-pic"><img src="assets/img/atelier/nav-certificate.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">자격증</span></a>
+    <a class="qnav-item qnav-item--drawing" href="drawing.html"><span class="qnav-pic"><img src="assets/img/atelier/nav-drawing.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">드로잉</span></a>
+    <a class="qnav-item qnav-item--photos" href="photos.html"><span class="qnav-pic"><img src="assets/img/atelier/nav-photos.webp" width="220" height="220" alt="" decoding="async"></span><span class="qnav-label">포토</span></a>
+  </div>
+</nav>
+
 <main id="main">
   <!-- HERO -->
-  <section class="hero" id="top">
+  <section class="hero hero-atelier" id="top">
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="eyebrow reveal"><span class="dot"></span>세종 다정동 · 아이라이크그린앤퍼포먼스미술학원</p>
@@ -86,8 +97,8 @@
           <span class="hero-slogan-spark" aria-hidden="true">✳</span>
           <span class="hero-slogan-text" aria-hidden="true"><span class="ch" style="--i:0">놀</span><span class="ch" style="--i:1">이</span><span class="ch" style="--i:2">도</span> <span class="ch" style="--i:3">교</span><span class="ch" style="--i:4">육</span><span class="ch" style="--i:5">이</span><span class="ch" style="--i:6">다</span><span class="ch" style="--i:7">!</span></span>
         </p>
-        <h1 class="reveal">아이의 오감이 자라는<br><em>프리미엄 생태·퍼포먼스 미술</em></h1>
-        <p class="lead reveal">흙과 모래, 물감과 그림책.<br>아이가 직접 만지고 부딪히며 자라는 네 개의 교실을 만나보세요.</p>
+        <h1 class="reveal"><span class="h1-pre">흙·모래·요리·퍼포먼스</span><em>차별화된 미술 수업</em></h1>
+        <p class="lead reveal">아이의 오감이 자라는 프리미엄 생태·퍼포먼스 미술.<br>흙과 모래, 물감과 그림책 — 아이가 직접 만지고 부딪히며 자라는 네 개의 교실을 만나보세요.</p>
         <div class="hero-actions reveal">
           <a class="btn btn-primary" href="https://m.place.naver.com/place/1026016932/booking" target="_blank" rel="noopener">
             네이버 예약 바로가기
@@ -107,27 +118,65 @@
       </div>
 
       <div class="hero-visual reveal">
-        <figure class="hero-frame">
+        <div class="leo-stage" role="group" aria-label="아이라이크 네 가지 교실 — 빼꼼 레오 세라믹 아치 쇼케이스, 원형 교실을 누르면 해당 교실로 이동합니다">
+          <img class="leo-art" src="assets/img/atelier/leo-peek.webp" width="895" height="1120" alt="크림빛 세라믹 아치 벽 위로 주황 멜빵을 입은 아기 고양이 레오가 빼꼼 올라와 흙가드닝·모래 미디어·그림책 쿠킹·퍼포먼스 네 개의 원형 유리창 교실을 들여다보는 모습" fetchpriority="high" decoding="async">
+        <a class="room-hit room-hit--soil" href="#room-soil" aria-label="01 흙가드닝 교실로 바로가기"></a>
+        <a class="room-hit room-hit--sand" href="#room-sand" aria-label="02 모래 미디어 교실로 바로가기"></a>
+        <a class="room-hit room-hit--cook" href="#room-cook" aria-label="03 그림책 쿠킹 교실로 바로가기"></a>
+        <a class="room-hit room-hit--perf" href="#room-perf" aria-label="04 퍼포먼스 교실로 바로가기"></a>
+        <a class="room-callout room-callout--soil" href="#room-soil"><i class="room-dot" aria-hidden="true"></i>흙가드닝</a>
+        <svg class="room-arrow room-arrow--soil" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M10 8 C 40 16, 58 38, 72 86"/><path vector-effect="non-scaling-stroke" d="M62 75 L72 86 L75 72"/></svg>
+        <a class="room-callout room-callout--sand" href="#room-sand"><i class="room-dot" aria-hidden="true"></i>모래 미디어</a>
+        <svg class="room-arrow room-arrow--sand" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M10 8 C 40 16, 58 38, 72 86"/><path vector-effect="non-scaling-stroke" d="M62 75 L72 86 L75 72"/></svg>
+        <a class="room-callout room-callout--cook" href="#room-cook"><i class="room-dot" aria-hidden="true"></i>그림책 쿠킹</a>
+        <svg class="room-arrow room-arrow--cook" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M8 96 C 20 48, 56 22, 88 12"/><path vector-effect="non-scaling-stroke" d="M77 22 L88 12 L74 10"/></svg>
+        <a class="room-callout room-callout--perf" href="#room-perf"><i class="room-dot" aria-hidden="true"></i>퍼포먼스</a>
+        <svg class="room-arrow room-arrow--perf" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M8 96 C 20 48, 56 22, 88 12"/><path vector-effect="non-scaling-stroke" d="M77 22 L88 12 L74 10"/></svg>
+        </div>
+        <div class="hero-note">
+          <span class="hero-note-num">4</span>
+          <p>개의 교실,<br>하나의 미술</p>
+        </div>
+      </div>
+    </div>
+    <div class="ambient-doodles" aria-hidden="true">
+      <img class="doodle doodle-bunny" src="assets/img/art-bunny.png" width="510" height="520" alt="">
+      <img class="doodle doodle-pika" src="assets/img/art-pikachu.png" width="452" height="520" alt="">
+      <img class="doodle doodle-leaf" src="assets/img/art-leafboat.png" width="900" height="1138" alt="">
+      <img class="doodle doodle-bento" src="assets/img/art-bento.png" width="1152" height="1030" alt="">
+    </div>
+  </section>
+
+  <!-- 00 LIVE STUDIO -->
+  <section class="live-studio" id="live-studio" aria-labelledby="liveTitle">
+    <div class="wrap live-inner">
+      <div class="live-head reveal">
+        <p class="label">00 &nbsp;LIVE STUDIO</p>
+        <h2 id="liveTitle">실제 수업 현장을<br><em>먼저 만나보세요</em></h2>
+        <p class="sec-sub">꾸민 사진이 아니라 세종 다정동 교실에서 오늘도 이어지는 수업의 순간입니다. 8장의 사진이 3.5초마다 천천히 넘어갑니다.</p>
+      </div>
+      <figure class="studio-frame reveal">
+        <div class="studio-arch">
           <div class="hero-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="아이라이크 실제 수업 사진 8장 자동 슬라이드">
             <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 / 8 · 퍼포먼스 교실">
               <img src="assets/img/hero.jpg" width="864" height="1080" alt="퍼포먼스 교실에서 노란 우주복을 입은 아이들이 거울 벽에 그린 그림을 꾸미고 있다" fetchpriority="high" loading="eager" decoding="async">
             </div>
-            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 / 8 · 모래 미디어 교실" aria-hidden="true">
+            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 / 8 · 모래 미디어 · 바닷속 창" aria-hidden="true">
               <img data-src="assets/img/gallery/sand_window_ocean.jpg" width="675" height="1200" style="--hero-pos:50% 48%" alt="벽의 둥근 원형 유리창 밖으로 파란 파도 영상이 흐르는 모래 교실과 낚시 교구가 보인다" decoding="async">
             </div>
-            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 / 8 · 흙 교실" aria-hidden="true">
+            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 / 8 · 흙 교실 · 대나무 물길" aria-hidden="true">
               <img data-src="assets/img/gallery/soil_bamboo.jpg" width="680" height="906" style="--hero-pos:50% 0%" alt="흙 위에 대나무를 엮어 수로를 만들고 냄비와 도구로 놀이하는 장면" decoding="async">
             </div>
             <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="4 / 8 · 그림책 요리 교실" aria-hidden="true">
               <img data-src="assets/img/gallery/cook_hungry_caterpillar.jpg" width="900" height="1200" style="--hero-pos:50% 35%" alt="초록과 파랑으로 물든 코인티슈 날개를 펼친 애벌레 조형물 옆에 포도·사과·바나나·키위를 담은 상자가 놓여 있다" decoding="async">
             </div>
-            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="5 / 8 · 퍼포먼스 교실" aria-hidden="true">
+            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="5 / 8 · 헨젤과 그레텔 교실" aria-hidden="true">
               <img data-src="assets/img/gallery/perf_hansel_room.jpg" width="675" height="1200" style="--hero-pos:50% 26%" alt="헨젤과 그레텔 벽화와 분홍 매트가 깔린 퍼포먼스 교실 전경" decoding="async">
             </div>
             <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="6 / 8 · 독후미술 · 수박수영장" aria-hidden="true">
               <img data-src="assets/img/gallery/cook_watermelon_room.jpg" width="900" height="1200" style="--hero-pos:50% 55%" alt="천장에 매달린 수박 조형물과 벽면의 수박 풀장 그림, 바닥에 붉은 쌀을 채운 커다란 수조가 놓여 있다" decoding="async">
             </div>
-            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="7 / 8 · 모래 미디어 교실" aria-hidden="true">
+            <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="7 / 8 · 모래 미디어 · 벚꽃 정원" aria-hidden="true">
               <img data-src="assets/img/gallery/sand_window_cherry.jpg" width="900" height="1200" style="--hero-pos:50% 50%" alt="둥근 원형 창으로 내려다본 모래 교실, 벚꽃나무 영상과 꽃 모양 교구가 가득하다" decoding="async">
             </div>
             <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="8 / 8 · 출강 · 단체 체험" aria-hidden="true">
@@ -145,18 +194,22 @@
             </div>
             <p class="hero-chip" aria-hidden="true"><span class="hero-chip-text">퍼포먼스 교실</span></p>
           </div>
-        </figure>
-        <div class="hero-note">
-          <span class="hero-note-num">4</span>
-          <p>개의 교실,<br>하나의 미술</p>
         </div>
+        <figcaption class="studio-cap">세종 다정동 본원 실제 수업 사진 — 좌우로 넘기거나 점을 눌러 보실 수 있습니다</figcaption>
+      </figure>
+      <div class="live-list-wrap reveal">
+        <ol class="live-list" aria-label="실제 수업 사진 8장 선택">
+            <li><button type="button" class="live-jump is-active" data-hero-jump="0" aria-pressed="true"><span class="n">01</span><span class="t">퍼포먼스 교실</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="1" aria-pressed="false"><span class="n">02</span><span class="t">모래 미디어 · 바닷속 창</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="2" aria-pressed="false"><span class="n">03</span><span class="t">흙 교실 · 대나무 물길</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="3" aria-pressed="false"><span class="n">04</span><span class="t">그림책 요리 교실</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="4" aria-pressed="false"><span class="n">05</span><span class="t">헨젤과 그레텔 교실</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="5" aria-pressed="false"><span class="n">06</span><span class="t">독후미술 · 수박수영장</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="6" aria-pressed="false"><span class="n">07</span><span class="t">모래 미디어 · 벚꽃 정원</span></button></li>
+            <li><button type="button" class="live-jump" data-hero-jump="7" aria-pressed="false"><span class="n">08</span><span class="t">출강 · 단체 체험</span></button></li>
+        </ol>
+        <p class="live-more reveal"><a class="p-more" href="photos.html">실제 수업 사진 145장 모두 보기 <span aria-hidden="true">→</span></a></p>
       </div>
-    </div>
-    <div class="ambient-doodles" aria-hidden="true">
-      <img class="doodle doodle-bunny" src="assets/img/art-bunny.png" width="510" height="520" alt="">
-      <img class="doodle doodle-pika" src="assets/img/art-pikachu.png" width="452" height="520" alt="">
-      <img class="doodle doodle-leaf" src="assets/img/art-leafboat.png" width="900" height="1138" alt="">
-      <img class="doodle doodle-bento" src="assets/img/art-bento.png" width="1152" height="1030" alt="">
     </div>
   </section>
 
@@ -200,7 +253,7 @@
       </header>
 
       <div class="class-grid">
-        <article class="class-card reveal">
+        <article class="class-card reveal" id="room-sand">
           <div class="class-gallery" data-gallery="index-room-sand">
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-sand" data-full="assets/img/gallery/sand_window_ocean.jpg" data-thumb="assets/img/gallery/thumb/sand_window_ocean.jpg" data-caption="원형 유리창 너머 파란 바닷속 모래 교실" data-cat-label="모래 미디어" data-alt="벽의 둥근 원형 유리창 밖으로 파란 파도 영상이 흐르는 모래 교실과 낚시 교구가 보인다"><img src="assets/img/gallery/thumb/sand_window_ocean.jpg" width="675" height="1200" loading="lazy" decoding="async" alt="벽의 둥근 원형 유리창 밖으로 파란 파도 영상이 흐르는 모래 교실과 낚시 교구가 보인다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">바닷속 모래 교실</span></button>
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-sand" data-full="assets/img/gallery/sand_window_cherry.jpg" data-thumb="assets/img/gallery/thumb/sand_window_cherry.jpg" data-caption="원형 유리창에 비친 벚꽃 모래정원" data-cat-label="모래 미디어" data-alt="둥근 원형 창으로 내려다본 모래 교실, 벚꽃나무 영상과 꽃 모양 교구가 가득하다"><img src="assets/img/gallery/thumb/sand_window_cherry.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="둥근 원형 창으로 내려다본 모래 교실, 벚꽃나무 영상과 꽃 모양 교구가 가득하다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">벚꽃 모래정원</span></button>
@@ -223,7 +276,7 @@
           </div>
         </article>
 
-        <article class="class-card reveal">
+        <article class="class-card reveal" id="room-soil">
           <div class="class-gallery" data-gallery="index-room-soil">
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-soil" data-full="assets/img/gallery/soil_bamboo.jpg" data-thumb="assets/img/gallery/thumb/soil_bamboo.jpg" data-caption="대나무로 만든 물길" data-cat-label="흙 교실" data-alt="흙 위에 대나무를 엮어 수로를 만들고 냄비와 도구로 놀이하는 장면"><img src="assets/img/gallery/thumb/soil_bamboo.jpg" width="680" height="906" loading="lazy" decoding="async" alt="흙 위에 대나무를 엮어 수로를 만들고 냄비와 도구로 놀이하는 장면"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">대나무 물길</span></button>
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-soil" data-full="assets/img/gallery/soil_tiger_done.jpg" data-thumb="assets/img/gallery/thumb/soil_tiger_done.jpg" data-caption="흙으로 완성한 호랑이" data-cat-label="흙 교실" data-alt="흰 천 위에 흙으로 빚어 꾸민 호랑이와 노란 꽃"><img src="assets/img/gallery/thumb/soil_tiger_done.jpg" width="1200" height="952" loading="lazy" decoding="async" alt="흰 천 위에 흙으로 빚어 꾸민 호랑이와 노란 꽃"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">흙으로 빚은 호랑이</span></button>
@@ -246,7 +299,7 @@
           </div>
         </article>
 
-        <article class="class-card reveal">
+        <article class="class-card reveal" id="room-perf">
           <div class="class-gallery" data-gallery="index-room-perf">
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-perf" data-full="assets/img/gallery/perf_yellow_santa.jpg" data-thumb="assets/img/gallery/thumb/perf_yellow_santa.jpg" data-caption="노란 우주복 입은 아이들의 퍼포먼스" data-cat-label="퍼포먼스" data-alt="노란 우주복과 산타 모자를 입은 아이들이 벽 앞에 나란히 서 있다"><img src="assets/img/gallery/thumb/perf_yellow_santa.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="노란 우주복과 산타 모자를 입은 아이들이 벽 앞에 나란히 서 있다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">노란 우주복 퍼포먼스</span></button>
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-perf" data-full="assets/img/gallery/perf_space_rocket.jpg" data-thumb="assets/img/gallery/thumb/perf_space_rocket.jpg" data-caption="우주 로켓을 벽에 그리는 아이" data-cat-label="퍼포먼스" data-alt="타일 벽에 우주 로켓 그림을 붓으로 칠하는 아이"><img src="assets/img/gallery/thumb/perf_space_rocket.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="타일 벽에 우주 로켓 그림을 붓으로 칠하는 아이"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">우주 로켓 그리기</span></button>
@@ -269,7 +322,7 @@
           </div>
         </article>
 
-        <article class="class-card reveal">
+        <article class="class-card reveal" id="room-cook">
           <div class="class-gallery" data-gallery="index-room-cook">
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-cook" data-full="assets/img/gallery/cook_hungry_caterpillar.jpg" data-thumb="assets/img/gallery/thumb/cook_hungry_caterpillar.jpg" data-caption="『배고픈 애벌레』 코인티슈 애벌레와 과일 한 상자" data-cat-label="요리·독후미술" data-alt="초록과 파랑으로 물든 코인티슈 날개를 펼친 애벌레 조형물 옆에 포도·사과·바나나·키위를 담은 상자가 놓여 있다"><img src="assets/img/gallery/thumb/cook_hungry_caterpillar.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="초록과 파랑으로 물든 코인티슈 날개를 펼친 애벌레 조형물 옆에 포도·사과·바나나·키위를 담은 상자가 놓여 있다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">배고픈 애벌레</span></button>
             <button type="button" class="photo-btn gallery-tile" data-lightbox data-gallery="index-room-cook" data-full="assets/img/gallery/cook_watermelon_room.jpg" data-thumb="assets/img/gallery/thumb/cook_watermelon_room.jpg" data-caption="수박수영장이 열린 교실" data-cat-label="요리·독후미술" data-alt="천장에 매달린 수박 조형물과 벽면의 수박 풀장 그림, 바닥에 붉은 쌀을 채운 커다란 수조가 놓여 있다"><img src="assets/img/gallery/thumb/cook_watermelon_room.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="천장에 매달린 수박 조형물과 벽면의 수박 풀장 그림, 바닥에 붉은 쌀을 채운 커다란 수조가 놓여 있다"><span class="tile-shade" aria-hidden="true"></span><span class="tile-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 5v12M5 11h12"/></svg></span><span class="tile-cap">수박수영장 교실</span></button>
@@ -543,6 +596,30 @@
           <span>인스타그램에서 전체 프로필 보기</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPAL CTA -->
+  <section class="atelier-cta" id="principal" aria-labelledby="principalTitle">
+    <div class="wrap">
+      <div class="atelier-cta-card reveal">
+        <div class="atelier-cta-copy">
+          <p class="label">FOR PRINCIPALS &nbsp;·&nbsp; FRANCHISE</p>
+          <h2 id="principalTitle">우리 아이의 특별함을 넘어,<br><em>원장님의 새로운 시작</em></h2>
+          <p>방 두 개로 개원, 보증금 0원, 최초 계약 2년. 흙·모래·요리·퍼포먼스 네 가지 교실을 그대로 운영하실 수 있습니다. 가맹비·로열티는 상담으로 안내드립니다.</p>
+          <div class="fran-cta">
+            <a class="btn btn-cream" href="franchise.html">가맹 안내 자세히 보기
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="btn btn-outline-cream" href="tel:1666-8703">가맹 상담 1666-8703</a>
+          </div>
+        </div>
+        <figure class="atelier-cta-art">
+          <div class="atelier-cta-frame">
+            <img src="assets/img/atelier/leo-lounge.webp" width="895" height="1120" loading="lazy" decoding="async" alt="초록 멜빵을 입은 아기 고양이 레오가 세라믹 아치 벽 위에 팔을 얹고 쉬고 있는 모습">
+          </div>
+        </figure>
       </div>
     </div>
   </section>
