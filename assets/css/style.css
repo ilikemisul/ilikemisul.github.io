@@ -119,12 +119,12 @@ section{scroll-margin-top:calc(var(--head) + 14px)}
 .site-head.is-stuck::after{opacity:1}
 .head-inner{display:flex; align-items:center; justify-content:space-between; gap:24px}
 
-.brand{display:flex; align-items:center; gap:11px; flex-shrink:0}
-.brand-mark{width:auto; height:36px; transition:height .35s var(--ease)}
+.brand{display:flex; align-items:center; gap:11px; flex:0 1 auto; min-width:0}
+.brand-mark{flex:0 0 auto; width:auto; height:36px; transition:height .35s var(--ease)}
 .site-head.is-stuck .brand-mark{height:30px}
-.brand-text{display:flex; flex-direction:column; line-height:1.15}
-.brand-text strong{font-size:16.5px; font-weight:700; letter-spacing:-.04em; line-height:1.12; color:var(--green)}
-.brand-text .brand-sub{margin-top:2px; font-size:11.5px; font-weight:600; letter-spacing:-.01em; line-height:1.2; color:var(--green-2); white-space:nowrap}
+.brand-text{display:flex; flex-direction:column; line-height:1.15; min-width:0}
+.brand-text strong{display:block; font-size:16.5px; font-weight:700; letter-spacing:-.04em; line-height:1.2; color:var(--green); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand-text .brand-sub{display:block; margin-top:2px; font-size:11.5px; font-weight:600; letter-spacing:-.01em; line-height:1.25; color:var(--green-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 
 .nav{display:flex; align-items:center; gap:30px}
 .nav a{
@@ -139,8 +139,8 @@ section{scroll-margin-top:calc(var(--head) + 14px)}
 .nav a:hover::after,.nav a.is-current::after{transform:scaleX(1)}
 .nav a.is-current{font-weight:600}
 
-.head-cta{display:flex; align-items:center; gap:10px}
-.burger{display:none; width:42px; height:42px; border-radius:50%; border:1px solid var(--line); position:relative}
+.head-cta{display:flex; align-items:center; gap:10px; flex:0 0 auto}
+.burger{display:none; flex:0 0 auto; width:42px; height:42px; border-radius:50%; border:1px solid var(--line); position:relative}
 .burger span{
   position:absolute; left:50%; width:16px; height:1.5px; background:var(--green);
   transform:translateX(-50%); transition:transform .35s var(--ease), opacity .2s;
@@ -828,7 +828,7 @@ section{scroll-margin-top:calc(var(--head) + 14px)}
 /* =========================================================
    LUXURY ATELIER REDESIGN — 2026-12-27
    ceramic cream · linen · alabaster · forest green · champagne gold
-   (빼꼼 레오 아치 쇼케이스 · 스토리 하이라이트 6원 내비 · 라이브 스튜디오)
+   (아이라이크 공식 마스코트 아치 쇼케이스 · 스토리 하이라이트 6원 내비 · 라이브 스튜디오)
    ========================================================= */
 :root{
   --cream:#FAF7F0;
@@ -934,17 +934,20 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
   border-bottom:1px solid var(--gold-line-2);
 }
 .quick-nav-inner{
-  display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:4px; align-items:start;
+  display:flex; align-items:flex-start; justify-content:center; gap:4px;
   width:min(600px, calc(100% - 28px)); margin-inline:auto;
+  padding-inline:env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
 }
 .qnav-item{
+  flex:1 1 0; min-width:0; max-width:96px;
   display:flex; flex-direction:column; align-items:center; gap:5px;
-  padding:4px 2px 2px; border-radius:18px; min-width:0;
+  padding:4px 2px 2px; border-radius:18px;
   color:var(--green); text-decoration:none;
   -webkit-tap-highlight-color:transparent;
 }
 .qnav-pic{
-  position:relative; display:block; width:48px; height:48px; border-radius:50%;
+  position:relative; display:block; flex:0 0 auto;
+  width:clamp(40px, 12vw, 50px); height:auto; aspect-ratio:1/1; border-radius:50%;
   padding:2.5px;
   background:linear-gradient(145deg,#F6E8CC 0%, #DFC58A 36%, #B08A3E 72%, #EBD8AE 100%);
   box-shadow:0 10px 18px -10px rgba(18,36,27,.5), inset 0 1px 0 rgba(255,255,255,.75);
@@ -1049,19 +1052,19 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 .hero-meta{margin-top:28px; color:var(--gold-deep); font-weight:600; letter-spacing:.08em}
 .hero-meta li + li::before{background:var(--gold)}
 
-/* ---------- LEO ARCH SHOWCASE (index hero + franchise hero) ---------- */
-.leo-stage{
+/* ---------- OFFICIAL MASCOT ARCH SHOWCASE (index hero + franchise hero) ---------- */
+.mascot-stage{
   position:relative; width:100%; aspect-ratio:895/1120;
   container-type:inline-size;
   isolation:isolate;
-  animation:leoFloat 7.5s ease-in-out infinite;
+  animation:mascotFloat 7.5s ease-in-out infinite;
   will-change:transform;
 }
-@keyframes leoFloat{
+@keyframes mascotFloat{
   0%,100%{transform:translateY(0)}
   50%{transform:translateY(-6px)}
 }
-.leo-art{
+.mascot-art{
   position:absolute; inset:0; width:100%; height:100%;
   object-fit:contain; pointer-events:none; user-select:none;
   -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,0) 0%, #000 9%, #000 90%, rgba(0,0,0,0) 100%), linear-gradient(to right, rgba(0,0,0,0) 0%, #000 6%, #000 94%, rgba(0,0,0,0) 100%);
@@ -1088,10 +1091,10 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 }
 .room-hit:hover::after,
 .room-hit:focus-visible::after,
-.leo-stage:has(.room-callout--soil:hover) .room-hit--soil::after,
-.leo-stage:has(.room-callout--sand:hover) .room-hit--sand::after,
-.leo-stage:has(.room-callout--cook:hover) .room-hit--cook::after,
-.leo-stage:has(.room-callout--perf:hover) .room-hit--perf::after{
+.mascot-stage:has(.room-callout--soil:hover) .room-hit--soil::after,
+.mascot-stage:has(.room-callout--sand:hover) .room-hit--sand::after,
+.mascot-stage:has(.room-callout--cook:hover) .room-hit--cook::after,
+.mascot-stage:has(.room-callout--perf:hover) .room-hit--perf::after{
   opacity:1; border-color:rgba(232,205,142,.95);
   box-shadow:0 0 0 4px rgba(223,197,138,.24), 0 0 26px rgba(255,238,186,.7);
   transform:scale(1.02);
@@ -1116,8 +1119,8 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
   background:var(--room-c,#A9744B);
   box-shadow:0 0 0 .16em rgba(255,255,255,.9), 0 0 0 .28em rgba(176,138,62,.22);
 }
-.room-callout--soil{left:1.4%; top:20.2%; --room-c:#A9744B}
-.room-callout--sand{right:1.4%; top:21.2%; --room-c:#3F93AF}
+.room-callout--soil{left:max(12px, 2.6%); top:20.2%; --room-c:#A9744B}
+.room-callout--sand{right:max(12px, 2.6%); top:21.2%; --room-c:#3F93AF}
 .room-callout--cook{left:31.7%; top:94.3%; translate:-50% 0; --room-c:#D29A45}
 .room-callout--perf{left:67.9%; top:94.3%; translate:-50% 0; --room-c:#6E9A6A}
 .room-callout:hover,.room-callout:focus-visible{
@@ -1129,10 +1132,10 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 .room-callout--perf:hover,.room-callout--perf:focus-visible{
   transform:translateY(-2px) scale(1.06);
 }
-.leo-stage:has(.room-hit--soil:hover,.room-hit--soil:focus-visible) .room-callout--soil,
-.leo-stage:has(.room-hit--sand:hover,.room-hit--sand:focus-visible) .room-callout--sand,
-.leo-stage:has(.room-hit--cook:hover,.room-hit--cook:focus-visible) .room-callout--cook,
-.leo-stage:has(.room-hit--perf:hover,.room-hit--perf:focus-visible) .room-callout--perf{
+.mascot-stage:has(.room-hit--soil:hover,.room-hit--soil:focus-visible) .room-callout--soil,
+.mascot-stage:has(.room-hit--sand:hover,.room-hit--sand:focus-visible) .room-callout--sand,
+.mascot-stage:has(.room-hit--cook:hover,.room-hit--cook:focus-visible) .room-callout--cook,
+.mascot-stage:has(.room-hit--perf:hover,.room-hit--perf:focus-visible) .room-callout--perf{
   border-color:var(--gold);
   box-shadow:inset 0 1px 0 #fff, 0 0 0 4px rgba(223,197,138,.36), 0 14px 22px -10px rgba(18,36,27,.55);
 }
@@ -1282,7 +1285,7 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 .fran-list li{border-bottom-color:rgba(223,197,138,.18)}
 .fran-list li::before{background:var(--gold-2)}
 
-/* ---------- PRINCIPAL CTA BANNER (lounge Leo) ---------- */
+/* ---------- PRINCIPAL CTA BANNER (lounge mascot) ---------- */
 .atelier-cta{padding:8px 0 100px; background:linear-gradient(180deg, var(--cream) 0%, #F6F1E6 100%)}
 .atelier-cta-card{
   position:relative; overflow:hidden; isolation:isolate;
@@ -1343,7 +1346,7 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 }
 
 @media (max-width:940px){
-  :root{--qnav:82px}
+  :root{--qnav:82px; --qnav-sticky:var(--qnav)}
   .quick-nav{
     position:sticky; top:var(--stuck); z-index:85;
     background:rgba(250,247,240,.94);
@@ -1364,17 +1367,17 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
   .atelier-cta{padding-bottom:78px}
   .atelier-cta-card{grid-template-columns:1fr; gap:30px; padding:40px 34px 36px}
   .atelier-cta-art{max-width:260px; justify-self:center}
-  .qnav-pic{width:46px; height:46px}
   .qnav-item{gap:4px}
   .qnav-label{font-size:10.5px}
 }
 
 @media (max-width:640px){
   :root{--qnav:78px}
-  .quick-nav-inner{width:calc(100% - 14px); gap:2px}
-  .qnav-pic{width:45px; height:45px; padding:2.2px}
+  .head-inner{gap:12px}
+  .quick-nav-inner{width:calc(100% - 24px); gap:2px; padding-inline:0}
+  .qnav-pic{padding:2.2px}
   .qnav-pic img{border-width:2.2px}
-  .qnav-label{font-size:10px; letter-spacing:-.05em}
+  .qnav-label{font-size:clamp(9.5px, 2.75vw, 10.5px); letter-spacing:-.05em}
   .qnav-label::after{width:11px; height:2px; margin-top:2px}
   .hero{padding:22px 0 58px}
   .hero h1{margin-top:14px}
@@ -1403,7 +1406,6 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 }
 
 @media (max-width:380px){
-  .qnav-pic{width:43px; height:43px}
   .qnav-label{font-size:9.5px}
 }
 
@@ -1414,6 +1416,6 @@ section{scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 14px)}
 }
 
 @media (prefers-reduced-motion: reduce){
-  .leo-stage,.hero-visual::before{animation:none !important}
+  .mascot-stage,.hero-visual::before{animation:none !important}
   .room-callout,.room-hit::after,.qnav-pic{transition:none !important}
 }

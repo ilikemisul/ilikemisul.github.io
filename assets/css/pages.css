@@ -893,7 +893,7 @@ body.lb-open{overflow:hidden}
   box-shadow:0 8px 18px -14px rgba(18,36,27,.4);
 }
 
-/* 가맹 히어로 — 첫 화면 구성 (head → peek 레오 아치 → more) */
+/* 가맹 히어로 — 첫 화면 구성 (head → 공식 마스코트 아치 → more) */
 .p-hero--franchise{overflow:hidden}
 .p-hero--franchise .p-hero-inner{
   display:grid;
@@ -995,9 +995,9 @@ body.lb-open{overflow:hidden}
   .p-hero-media{outline-offset:6px}
 }
 @media (max-width:640px){
-  .page-franchise .p-hero{padding:8px 0 42px}
+  .page-franchise .p-hero{padding:14px 0 42px; scroll-margin-top:calc(var(--head) + var(--qnav-sticky) + 8px)}
   .page-franchise .p-crumb{display:none}
-  .page-franchise .p-hero-head .label{margin-top:2px; font-size:10px; letter-spacing:.2em}
+  .page-franchise .p-hero-head .label{margin-top:4px; font-size:10px; letter-spacing:.2em}
   .page-franchise .p-hero h1{margin-top:6px; font-size:1.92rem; line-height:1.14; letter-spacing:-.05em}
   .page-franchise .p-hero h1 .h1-pre{font-size:.6em; margin-bottom:3px; letter-spacing:-.035em}
   .page-franchise .hero-pills{margin-top:10px; gap:6px}
@@ -1011,7 +1011,7 @@ body.lb-open{overflow:hidden}
   .p-hero .lead{margin-top:14px; font-size:14.5px}
 }
 @media (max-width:860px){
-  .pg-filter-wrap{top:calc(var(--stuck) + 70px)}
+  .pg-filter-wrap{top:calc(var(--stuck) + var(--qnav) + 2px)}
 }
 @media (max-width:380px){
   .page-franchise .p-hero h1{font-size:1.78rem}
