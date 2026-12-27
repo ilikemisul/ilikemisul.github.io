@@ -27,6 +27,44 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
+  /* ---------- quick nav: 스크롤을 내릴 때는 잠시 접어 히어로 마스코트 머리를 가리지 않게 ---------- */
+  var qnav = document.getElementById("quickNav");
+  if (qnav) {
+    var qnavMq = window.matchMedia("(max-width: 940px)");
+    var mascotStage = document.querySelector(".mascot-stage");
+    var qnavLastY = window.scrollY;
+    var qnavBase = 0;
+    var qnavCoversMascot = function () {
+      if (!mascotStage) return false;
+      var bandTop = parseFloat(getComputedStyle(qnav).top);
+      if (isNaN(bandTop)) bandTop = 0;
+      var bandBottom = bandTop + qnav.offsetHeight;
+      var sr = mascotStage.getBoundingClientRect();
+      return sr.top < bandBottom && sr.bottom > bandTop;
+    };
+    var updateQnav = function () {
+      var y = window.scrollY;
+      if (!qnavMq.matches) {
+        qnav.classList.remove("is-tucked");
+        qnavLastY = y;
+        return;
+      }
+      if (!qnavBase) qnavBase = qnav.offsetTop + qnav.offsetHeight;
+      var dy = y - qnavLastY;
+      if (y <= qnavBase) {
+        qnav.classList.remove("is-tucked");
+      } else if (dy > 1) {
+        qnav.classList.add("is-tucked");
+      } else if (dy < -8 && !qnavCoversMascot()) {
+        qnav.classList.remove("is-tucked");
+      }
+      qnavLastY = y;
+    };
+    window.addEventListener("scroll", updateQnav, { passive: true });
+    window.addEventListener("resize", function () { qnavBase = 0; updateQnav(); }, { passive: true });
+    updateQnav();
+  }
+
   /* ---------- mobile nav ---------- */
   var burger = document.getElementById("burger");
   var nav = document.getElementById("nav");
